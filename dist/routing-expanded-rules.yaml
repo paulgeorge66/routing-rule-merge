@@ -4011,8 +4011,6 @@
   - DOMAIN-SUFFIX,123hala.com,DIRECT
   - DOMAIN-SUFFIX,123hao.com,DIRECT
   - DOMAIN-SUFFIX,123huaiyun.com,DIRECT
-  - DOMAIN-SUFFIX,123juzi.com,DIRECT
-  - DOMAIN-SUFFIX,123juzi.net,DIRECT
   - DOMAIN-SUFFIX,123kanfang.com,DIRECT
   - DOMAIN-SUFFIX,123langlang.com,DIRECT
   - DOMAIN-SUFFIX,123lm.com,DIRECT
@@ -11109,6 +11107,7 @@
   - DOMAIN-SUFFIX,95xiu.com,DIRECT
   - DOMAIN-SUFFIX,95ye.com,DIRECT
   - DOMAIN-SUFFIX,95yijing.com,DIRECT
+  - DOMAIN-SUFFIX,95ykf.com,DIRECT
   - DOMAIN-SUFFIX,96.100.in-addr.arpa,DIRECT
   - DOMAIN-SUFFIX,960123.com,DIRECT
   - DOMAIN-SUFFIX,960638.com,DIRECT
@@ -22340,6 +22339,7 @@
   - DOMAIN-SUFFIX,chatopera.com,DIRECT
   - DOMAIN-SUFFIX,chatppt.com,DIRECT
   - DOMAIN-SUFFIX,chatqp.net,DIRECT
+  - DOMAIN-SUFFIX,chatterflycdn.com,DIRECT
   - DOMAIN-SUFFIX,chatvgx.com,DIRECT
   - DOMAIN-SUFFIX,chatyygpt.com,DIRECT
   - DOMAIN-SUFFIX,chawo.com,DIRECT
@@ -23366,6 +23366,7 @@
   - DOMAIN-SUFFIX,chinahosesupply.com,DIRECT
   - DOMAIN-SUFFIX,chinahotelgz.com,DIRECT
   - DOMAIN-SUFFIX,chinahpa.org,DIRECT
+  - DOMAIN-SUFFIX,chinahpsy.com,DIRECT
   - DOMAIN-SUFFIX,chinahqjjw.com,DIRECT
   - DOMAIN-SUFFIX,chinahr.com,DIRECT
   - DOMAIN-SUFFIX,chinahrt.com,DIRECT
@@ -66074,6 +66075,7 @@
   - DOMAIN-SUFFIX,meiyujt.net,DIRECT
   - DOMAIN-SUFFIX,meiyuko.com,DIRECT
   - DOMAIN-SUFFIX,meiyuwang.com,DIRECT
+  - DOMAIN-SUFFIX,meizgd.com,DIRECT
   - DOMAIN-SUFFIX,meizhan.com,DIRECT
   - DOMAIN-SUFFIX,meizhandian.com,DIRECT
   - DOMAIN-SUFFIX,meizhanggui.cc,DIRECT
@@ -75483,7 +75485,9 @@
   - DOMAIN-SUFFIX,qifeng-safety.com,DIRECT
   - DOMAIN-SUFFIX,qifeng.com,DIRECT
   - DOMAIN-SUFFIX,qifenxiao.com,DIRECT
+  - DOMAIN-SUFFIX,qifu.com,DIRECT
   - DOMAIN-SUFFIX,qifu.me,DIRECT
+  - DOMAIN-SUFFIX,qifu.tech,DIRECT
   - DOMAIN-SUFFIX,qifuip.com,DIRECT
   - DOMAIN-SUFFIX,qigonggate.com,DIRECT
   - DOMAIN-SUFFIX,qigongworld.net,DIRECT
@@ -85610,6 +85614,7 @@
   - DOMAIN-SUFFIX,styles-sys.com,DIRECT
   - DOMAIN-SUFFIX,stzc.com,DIRECT
   - DOMAIN-SUFFIX,stztz.com,DIRECT
+  - DOMAIN-SUFFIX,stzy.com,DIRECT
   - DOMAIN-SUFFIX,stzzx.com,DIRECT
   - DOMAIN-SUFFIX,su-jiao.com,DIRECT
   - DOMAIN-SUFFIX,su-long.com,DIRECT
@@ -93436,6 +93441,7 @@
   - DOMAIN-SUFFIX,viczz.com,DIRECT
   - DOMAIN-SUFFIX,vid12060hl.com,DIRECT
   - DOMAIN-SUFFIX,viday.org,DIRECT
+  - DOMAIN-SUFFIX,vidda.tv,DIRECT
   - DOMAIN-SUFFIX,videaba.com,DIRECT
   - DOMAIN-SUFFIX,videasoft.com,DIRECT
   - DOMAIN-SUFFIX,video-study.com,DIRECT
@@ -123449,6 +123455,7 @@
   - DOMAIN-SUFFIX,alibabacloud.com.my,PROXY
   - DOMAIN-SUFFIX,alibabacloud.com.sg,PROXY
   - DOMAIN-SUFFIX,alibabacloud.com.tw,PROXY
+  - DOMAIN-SUFFIX,alibabacloudsso.com,PROXY
   - DOMAIN-SUFFIX,alienware.ae,PROXY
   - DOMAIN-SUFFIX,alienware.at,PROXY
   - DOMAIN-SUFFIX,alienware.be,PROXY
