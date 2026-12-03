@@ -38677,6 +38677,7 @@
   - DOMAIN-SUFFIX,gdolai.com,DIRECT
   - DOMAIN-SUFFIX,gdou.com,DIRECT
   - DOMAIN-SUFFIX,gdpace.com,DIRECT
+  - DOMAIN-SUFFIX,gdpass.com,DIRECT
   - DOMAIN-SUFFIX,gdpcdz.com,DIRECT
   - DOMAIN-SUFFIX,gdpdd.com,DIRECT
   - DOMAIN-SUFFIX,gdpengquan.com,DIRECT
@@ -43670,6 +43671,7 @@
   - DOMAIN-SUFFIX,gzmpc.com,DIRECT
   - DOMAIN-SUFFIX,gzmri.com,DIRECT
   - DOMAIN-SUFFIX,gzmstech.com,DIRECT
+  - DOMAIN-SUFFIX,gzmtr.cc,DIRECT
   - DOMAIN-SUFFIX,gzmtr.com,DIRECT
   - DOMAIN-SUFFIX,gzmtrticket.com,DIRECT
   - DOMAIN-SUFFIX,gzmylike.com,DIRECT
@@ -81872,6 +81874,7 @@
   - DOMAIN-SUFFIX,shenzhenjgw.com,DIRECT
   - DOMAIN-SUFFIX,shenzhenlianhua.com,DIRECT
   - DOMAIN-SUFFIX,shenzhenmakerfaire.com,DIRECT
+  - DOMAIN-SUFFIX,shenzhenmc.com,DIRECT
   - DOMAIN-SUFFIX,shenzhenshouxin.com,DIRECT
   - DOMAIN-SUFFIX,shenzhenshuixie.com,DIRECT
   - DOMAIN-SUFFIX,shenzhentong.com,DIRECT
@@ -105730,6 +105733,7 @@
   - DOMAIN-SUFFIX,yoyokko.com,DIRECT
   - DOMAIN-SUFFIX,yoyoogo.com,DIRECT
   - DOMAIN-SUFFIX,yoyosc.com,DIRECT
+  - DOMAIN-SUFFIX,yoyoticket.com,DIRECT
   - DOMAIN-SUFFIX,yoyotown.com,DIRECT
   - DOMAIN-SUFFIX,yoyou.com,DIRECT
   - DOMAIN-SUFFIX,yoytang.com,DIRECT
@@ -143991,6 +143995,7 @@
   - DOMAIN-SUFFIX,viber.co,PROXY
   - DOMAIN-SUFFIX,viber.com,PROXY
   - DOMAIN-SUFFIX,viber.me,PROXY
+  - DOMAIN-SUFFIX,vibes.ai,PROXY
   - DOMAIN-SUFFIX,victimsofcommunism.org,PROXY
   - DOMAIN-SUFFIX,vid.me,PROXY
   - DOMAIN-SUFFIX,vidble.com,PROXY
@@ -146144,6 +146149,7 @@
   - DOMAIN-SUFFIX,yb-payment.ru,PROXY
   - DOMAIN-SUFFIX,yccdn.ru,PROXY
   - DOMAIN-SUFFIX,yclients.com,PROXY
+  - DOMAIN-SUFFIX,yclients.ru,PROXY
   - DOMAIN-SUFFIX,ycombinator.com,PROXY
   - DOMAIN-SUFFIX,ydb.tech,PROXY
   - DOMAIN-SUFFIX,ydn.com.tw,PROXY
