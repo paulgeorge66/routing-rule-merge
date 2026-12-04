@@ -69,6 +69,13 @@ sources:
   rules:
   - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
+- name: vscode_marketplace
+  section: top-proxy
+  parser: inline
+  rules:
+  - DOMAIN,marketplace.visualstudio.com
+  - DOMAIN-SUFFIX,gallerycdn.vsassets.io
+  - DOMAIN-SUFFIX,gallery.vsassets.io
 - name: bm7_microsoft
   section: top-direct
   parser: classical_payload
@@ -280,6 +287,14 @@ behavior_checks:
   action: PROXY
 - domain: chatgpt-async-webps-prod-example-1.webpubsub.azure.com
   action: PROXY
+- domain: marketplace.visualstudio.com
+  action: PROXY
+- domain: google.gallerycdn.vsassets.io
+  action: PROXY
+- domain: ms-python.gallery.vsassets.io
+  action: PROXY
+- domain: vsassets.io
+  action: DIRECT
 - domain: www.microsoft.com
   action: DIRECT
 - domain: kimi.ai
