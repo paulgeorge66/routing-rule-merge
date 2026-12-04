@@ -6,6 +6,7 @@
   - DOMAIN,copilotprodattachments.blob.core.windows.net,PROXY
   - DOMAIN,fonts.googleapis.com,PROXY
   - DOMAIN,fonts.gstatic.com,PROXY
+  - DOMAIN,marketplace.visualstudio.com,PROXY
   - DOMAIN,o33249.ingest.sentry.io,PROXY
   - DOMAIN,o33249.ingest.us.sentry.io,PROXY
   - DOMAIN,openai.qualtrics.com,PROXY
@@ -28,6 +29,8 @@
   - DOMAIN-SUFFIX,copilot.microsoft.com,PROXY
   - DOMAIN-SUFFIX,crixet.com,PROXY
   - DOMAIN-SUFFIX,dl.google.com,PROXY
+  - DOMAIN-SUFFIX,gallery.vsassets.io,PROXY
+  - DOMAIN-SUFFIX,gallerycdn.vsassets.io,PROXY
   - DOMAIN-SUFFIX,githubcopilot.com,PROXY
   - DOMAIN-SUFFIX,googleapis.cn,PROXY
   - DOMAIN-SUFFIX,gvt1.com,PROXY

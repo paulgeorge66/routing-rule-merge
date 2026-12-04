@@ -6,6 +6,7 @@ DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
+DOMAIN,marketplace.visualstudio.com
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
@@ -28,6 +29,8 @@ DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,dl.google.com
+DOMAIN-SUFFIX,gallery.vsassets.io
+DOMAIN-SUFFIX,gallerycdn.vsassets.io
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,gvt1.com
