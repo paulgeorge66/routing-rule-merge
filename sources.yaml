@@ -165,10 +165,11 @@ sources:
   - DOMAIN-SUFFIX
   required_rules:
   - DOMAIN-SUFFIX,apple.com
+# Temporarily pin the whole validated cohort: the newer China CIDR feed lost substantial address coverage.
 - name: loyal_private
   section: direct
   parser: domain_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/private.txt
   min_rules: 78
   max_rules: 390
   required_types:
@@ -176,7 +177,7 @@ sources:
 - name: loyal_direct
   section: direct
   parser: domain_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/direct.txt
   max_rules: 334059
   required_types:
   - DOMAIN-SUFFIX
@@ -184,13 +185,13 @@ sources:
 - name: loyal_applications
   section: direct
   parser: classical_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/applications.txt
   min_rules: 58
   max_rules: 294
 - name: loyal_lancidr
   section: direct
   parser: cidr_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/lancidr.txt
   min_rules: 10
   max_rules: 54
   required_types:
@@ -198,7 +199,7 @@ sources:
 - name: loyal_cncidr
   section: direct
   parser: cidr_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/cncidr.txt
   max_rules: 28944
   required_types:
   - IP-CIDR
@@ -231,7 +232,7 @@ sources:
 - name: loyal_proxy
   section: proxy
   parser: domain_payload
-  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
+  url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/51d807f1c22119a1e2880f49a30ba8f75bd850c0/proxy.txt
   max_rules: 81327
   required_types:
   - DOMAIN-SUFFIX
