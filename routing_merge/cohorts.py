@@ -60,8 +60,10 @@ class CohortFetcher:
 
         try:
             owner, repo, ref = group
-            metadata, _ = download(f'https://api.github.com/repos/{owner}/{repo}/commits/{quote(ref, safe="")}', limit=1_000_000)
-            sha = json.loads(metadata)['sha']
+            sha = ref
+            if not re.fullmatch(r'[a-f0-9]{40}', ref):
+                metadata, _ = download(f'https://api.github.com/repos/{owner}/{repo}/commits/{quote(ref, safe="")}', limit=1_000_000)
+                sha = json.loads(metadata)['sha']
             if not isinstance(sha, str) or not re.fullmatch(r'[a-f0-9]{40}', sha):
                 raise ValueError('invalid upstream revision')
             if cached and sha == cached['revision_sha']:
