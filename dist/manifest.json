@@ -72,18 +72,18 @@
       "rules": null
     },
     "proxy-dns-domains.yaml": {
-      "bytes": 600881,
-      "sha256": "d27064864da1b12b6bd440a9cef0028d43ed4276a74fbe8d555448157a552b58",
-      "rules": 24711
+      "bytes": 601010,
+      "sha256": "05102dd7b00f409fef84839016a38ce4d7b915d8ea76dc5b9b08dafea7be77cc",
+      "rules": 24716
     },
     "proxy-domains.list": {
-      "bytes": 402012,
-      "sha256": "b0e5d78f8e5dabd02fe3dbd0001e0477c0e8e5fdce374c61390d051bdfcd1dff",
-      "rules": 24660
+      "bytes": 402067,
+      "sha256": "e697a402e676697c5da42e516dce430756be6b4a2f7c628d9c453afc38e7d4d4",
+      "rules": 24663
     },
     "proxy-domains.mrs": {
-      "bytes": 178282,
-      "sha256": "d83935afab25c0a400d7989fd0a6b1f0b43b6e0787b741b32b894c0f4bc3bf20",
+      "bytes": 178442,
+      "sha256": "14d4564ba59cda74b67ea5d51fb2b174c3ecf4c24db0215862573d21d46018f6",
       "rules": null
     },
     "proxy-misc.list": {
@@ -92,19 +92,19 @@
       "rules": 0
     },
     "routing-dns-providers.yaml": {
-      "bytes": 3429101,
-      "sha256": "185826451336d33f919abacbf1f4d31e7c9851f7797116c5bff592ac8f9d0f8a",
-      "rules": 136805
+      "bytes": 3429351,
+      "sha256": "f4eeba071710dd25534f73252ccd83e2317476fdf3b57fbac20362ec0da241b4",
+      "rules": 136812
     },
     "routing-expanded-fragment.yaml": {
-      "bytes": 5427974,
-      "sha256": "d781e6405504e1f704be15b2e97b5e4c5acaa4eb4ef92cbaedbbad97a94d5126",
-      "rules": 142337
+      "bytes": 5428260,
+      "sha256": "f3cba0910a3ea23536f697159c72e5a2e19015926c1e62dfe7d915975749e8c1",
+      "rules": 142344
     },
     "routing-expanded-rules.yaml": {
-      "bytes": 5427990,
-      "sha256": "b0c961110d636d6660fe104265e7d0fe3328e133145bf2334cff78a161132c8e",
-      "rules": 142338
+      "bytes": 5428276,
+      "sha256": "6e9d5e8d8bc8a755bba55e0b7266e84b7ff3016700fa6441db5c6adbec34c72a",
+      "rules": 142345
     },
     "top-direct.list": {
       "bytes": 20563,
@@ -112,9 +112,9 @@
       "rules": 678
     },
     "top-proxy.list": {
-      "bytes": 2131,
-      "sha256": "7134230e8f27ab216783d2dd09c2931f7289f52333000b56ac844958df9da225",
-      "rules": 60
+      "bytes": 2256,
+      "sha256": "e3fe1ee871b74bbbf6f71de42be12f29d25bf1da554d5d71914a521f7cdda544",
+      "rules": 64
     }
   },
   "degraded": false

@@ -7,6 +7,8 @@
   - DOMAIN,fonts.googleapis.com,PROXY
   - DOMAIN,fonts.gstatic.com,PROXY
   - DOMAIN,marketplace.visualstudio.com,PROXY
+  - DOMAIN,o207216.ingest.sentry.io,PROXY
+  - DOMAIN,o207216.ingest.us.sentry.io,PROXY
   - DOMAIN,o33249.ingest.sentry.io,PROXY
   - DOMAIN,o33249.ingest.us.sentry.io,PROXY
   - DOMAIN,openai.qualtrics.com,PROXY
@@ -46,12 +48,14 @@
   - DOMAIN-SUFFIX,openai.com,PROXY
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,PROXY
   - DOMAIN-SUFFIX,openai.org,PROXY
+  - DOMAIN-SUFFIX,openaimerge.com,PROXY
   - DOMAIN-SUFFIX,photos.live.com,PROXY
   - DOMAIN-SUFFIX,play-apps-features.googleusercontent.com,PROXY
   - DOMAIN-SUFFIX,play-fe.googleapis.com,PROXY
   - DOMAIN-SUFFIX,play-lh.googleusercontent.com,PROXY
   - DOMAIN-SUFFIX,play.google.com,PROXY
   - DOMAIN-SUFFIX,play.googleapis.com,PROXY
+  - DOMAIN-SUFFIX,searchgpt.com,PROXY
   - DOMAIN-SUFFIX,skydrive.wns.windows.com,PROXY
   - DOMAIN-SUFFIX,sora.com,PROXY
   - DOMAIN-SUFFIX,storage.live.com,PROXY
@@ -135181,6 +135185,7 @@
   - DOMAIN-SUFFIX,qcomgeo2.com,PROXY
   - DOMAIN-SUFFIX,qctconnect.com,PROXY
   - DOMAIN-SUFFIX,qdiehzz7.me,PROXY
+  - DOMAIN-SUFFIX,qgcmz.com,PROXY
   - DOMAIN-SUFFIX,qgirl.com.tw,PROXY
   - DOMAIN-SUFFIX,qi-gong.me,PROXY
   - DOMAIN-SUFFIX,qianbai.tw,PROXY
@@ -140246,6 +140251,7 @@
   - DOMAIN-SUFFIX,waccas.com,PROXY
   - DOMAIN-SUFFIX,wadax.ne.jp,PROXY
   - DOMAIN-SUFFIX,waffle1999.com,PROXY
+  - DOMAIN-SUFFIX,waifulabs.com,PROXY
   - DOMAIN-SUFFIX,waildberies.ru,PROXY
   - DOMAIN-SUFFIX,wainao.me,PROXY
   - DOMAIN-SUFFIX,waisongcha.com,PROXY
@@ -141155,6 +141161,7 @@
   - DOMAIN-SUFFIX,xn--r8jwklh769h2mc880dk1o431a.com,PROXY
   - DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,PROXY
   - DOMAIN-SUFFIX,xn--sjqr38j.com,PROXY
+  - DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com,PROXY
   - DOMAIN-SUFFIX,xn--tkry91n.com,PROXY
   - DOMAIN-SUFFIX,xn--u2u927b.com,PROXY
   - DOMAIN-SUFFIX,xn--ubt498knmf.com,PROXY
