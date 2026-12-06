@@ -121776,6 +121776,9 @@
   - DOMAIN-SUFFIX,bybit.biz,PROXY
   - DOMAIN-SUFFIX,bybit.cloud,PROXY
   - DOMAIN-SUFFIX,bybit.com,PROXY
+  - DOMAIN-SUFFIX,bybit.eu,PROXY
+  - DOMAIN-SUFFIX,bybit.kz,PROXY
+  - DOMAIN-SUFFIX,bybit.org,PROXY
   - DOMAIN-SUFFIX,bybitglobal.com,PROXY
   - DOMAIN-SUFFIX,bycbe.com,PROXY
   - DOMAIN-SUFFIX,bycsi.com,PROXY
@@ -125563,7 +125566,9 @@
   - DOMAIN-SUFFIX,fetlife.com,PROXY
   - DOMAIN-SUFFIX,ff.im,PROXY
   - DOMAIN-SUFFIX,ffacebook.com,PROXY
+  - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY
   - DOMAIN-SUFFIX,ffddff.com,PROXY
+  - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY
   - DOMAIN-SUFFIX,fffdm.com,PROXY
   - DOMAIN-SUFFIX,fffucked.com,PROXY
   - DOMAIN-SUFFIX,fflick.com,PROXY
@@ -140828,6 +140833,7 @@
   - DOMAIN-SUFFIX,wsjplus.com,PROXY
   - DOMAIN-SUFFIX,wsjshop.com,PROXY
   - DOMAIN-SUFFIX,wsjwine.com,PROXY
+  - DOMAIN-SUFFIX,wsot2022.com,PROXY
   - DOMAIN-SUFFIX,wtfpass.com,PROXY
   - DOMAIN-SUFFIX,wtfpeople.com,PROXY
   - DOMAIN-SUFFIX,wtmobile.com,PROXY
