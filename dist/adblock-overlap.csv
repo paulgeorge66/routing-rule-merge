@@ -442,6 +442,7 @@ direct,"DOMAIN-SUFFIX,cdu.cc",DIRECT,"DOMAIN-SUFFIX,cdu.cc",REJECT
 direct,"DOMAIN-SUFFIX,chance-ad.com",DIRECT,"DOMAIN-SUFFIX,chance-ad.com",REJECT
 direct,"DOMAIN-SUFFIX,chinaciaf.org",DIRECT,"DOMAIN-SUFFIX,chinaciaf.org",REJECT
 direct,"DOMAIN-SUFFIX,chiq-cloud.com",DIRECT,"DOMAIN-SUFFIX,chiq-cloud.com",REJECT
+direct,"DOMAIN-SUFFIX,chixiatech.com",DIRECT,"DOMAIN-SUFFIX,chixiatech.com",REJECT
 direct,"DOMAIN-SUFFIX,chshcms.net",DIRECT,"DOMAIN-SUFFIX,chshcms.net",REJECT
 direct,"DOMAIN-SUFFIX,cityhuitech.com",DIRECT,"DOMAIN-SUFFIX,cityhuitech.com",REJECT
 direct,"DOMAIN-SUFFIX,clickwifi.net",DIRECT,"DOMAIN-SUFFIX,clickwifi.net",REJECT
@@ -614,7 +615,6 @@ direct,"DOMAIN-SUFFIX,ltdzz.com",DIRECT,"DOMAIN-SUFFIX,ltdzz.com",REJECT
 direct,"DOMAIN-SUFFIX,ludashi.com",DIRECT,"DOMAIN-SUFFIX,ludashi.com",REJECT
 direct,"DOMAIN-SUFFIX,luyouxia.net",DIRECT,"DOMAIN-SUFFIX,luyouxia.net",REJECT
 direct,"DOMAIN-SUFFIX,lydownload.net",DIRECT,"DOMAIN-SUFFIX,lydownload.net",REJECT
-direct,"DOMAIN-SUFFIX,lyjq9gwob.com",DIRECT,"DOMAIN-SUFFIX,lyjq9gwob.com",REJECT
 direct,"DOMAIN-SUFFIX,m43ocq1uoj.com",DIRECT,"DOMAIN-SUFFIX,m43ocq1uoj.com",REJECT
 direct,"DOMAIN-SUFFIX,makeding.com",DIRECT,"DOMAIN-SUFFIX,makeding.com",REJECT
 direct,"DOMAIN-SUFFIX,mangomob.net",DIRECT,"DOMAIN-SUFFIX,mangomob.net",REJECT
