@@ -116341,8 +116341,8 @@
   - DOMAIN,medone-education.thieme.com,PROXY
   - DOMAIN,muse.jhu.edu,PROXY
   - DOMAIN,nbbb1bb7.pmhcjk.com,PROXY
-  - DOMAIN,ntp-c.colorado.edu,PROXY
   - DOMAIN,ntp.time.nl,PROXY
+  - DOMAIN,ntp.ufe.cz,PROXY
   - DOMAIN,ntp0.ntp-servers.net,PROXY
   - DOMAIN,ntp1.ntp-servers.net,PROXY
   - DOMAIN,ntp1.time.nl,PROXY
@@ -116378,12 +116378,13 @@
   - DOMAIN,rsshub.umzzz.com,PROXY
   - DOMAIN,rsshub.woodland.cafe,PROXY
   - DOMAIN,rsshub2.asailor.org,PROXY
+  - DOMAIN,stdtime.gov.hk,PROXY
   - DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,PROXY
+  - DOMAIN,time.chu.nrc.ca,PROXY
+  - DOMAIN,time.nrc.ca,PROXY
+  - DOMAIN,time.smg.gov.mo,PROXY
+  - DOMAIN,time.ufe.cz,PROXY
   - DOMAIN,ubisoft.siteintercept.qualtrics.com,PROXY
-  - DOMAIN,ut1-time.colorado.edu,PROXY
-  - DOMAIN,utcnist.colorado.edu,PROXY
-  - DOMAIN,utcnist2.colorado.edu,PROXY
-  - DOMAIN,utcnist3.colorado.edu,PROXY
   - DOMAIN,widgets.stripst.com,PROXY
   - DOMAIN,wrds-www.wharton.upenn.edu,PROXY
   - DOMAIN,ws.audioscrobbler.com,PROXY
@@ -131807,7 +131808,6 @@
   - DOMAIN-SUFFIX,ntp.t.ring.gr.jp,PROXY
   - DOMAIN-SUFFIX,ntp.tohoku.ac.jp,PROXY
   - DOMAIN-SUFFIX,ntp.tut.ac.jp,PROXY
-  - DOMAIN-SUFFIX,ntp.ufe.cz,PROXY
   - DOMAIN-SUFFIX,ntp0.ring.gr.jp,PROXY
   - DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp,PROXY
   - DOMAIN-SUFFIX,ntp1.plala.or.jp,PROXY
@@ -137058,7 +137058,6 @@
   - DOMAIN-SUFFIX,time-messenger.ru,PROXY
   - DOMAIN-SUFFIX,time.com,PROXY
   - DOMAIN-SUFFIX,time.gov,PROXY
-  - DOMAIN-SUFFIX,time.nrc.ca,PROXY
   - DOMAIN-SUFFIX,timefxapp.com,PROXY
   - DOMAIN-SUFFIX,timerbank.ru,PROXY
   - DOMAIN-SUFFIX,timesmembership.com,PROXY
