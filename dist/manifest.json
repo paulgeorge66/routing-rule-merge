@@ -37,23 +37,23 @@
       "rules": 11
     },
     "direct-cidr.list": {
-      "bytes": 86983,
-      "sha256": "e67fdf9ca8d1bfd43166b4a2a19866638baca97238d934910a746372cdd892db",
-      "rules": 5422
+      "bytes": 87399,
+      "sha256": "51676d267f03cf4059fc69f27315a6510f84837adbd6b12d959013d0276471e9",
+      "rules": 5444
     },
     "direct-cidr.mrs": {
-      "bytes": 24720,
-      "sha256": "eb35d620f90c334ef2a60c72881f3f3b9bc35f6df002222f9a074d1c48a4d3d6",
+      "bytes": 24941,
+      "sha256": "8ec31b676b687d6249fdda0b91aa24615d79a98e74883635d4869a2cdcba8a3e",
       "rules": null
     },
     "direct-domains.list": {
-      "bytes": 1580615,
-      "sha256": "9bf71a2725169f6a7dfb41f99997174c7feeb16e5c1628e2ad65e8bbc481a74f",
-      "rules": 108439
+      "bytes": 1579616,
+      "sha256": "3da6cb73422a661215b05ea1d6f1e579579ec9d84f791169c6faf3444639ac23",
+      "rules": 108372
     },
     "direct-domains.mrs": {
-      "bytes": 518506,
-      "sha256": "91aada49924cd0a10448c6e88eb8a51578ada702f40ec6bd249d8743d81c5db5",
+      "bytes": 518363,
+      "sha256": "4de58a39b852979a4b7bfeddaad9e028958f1e1f1b6ff94ad89fed52dc40cb9b",
       "rules": null
     },
     "direct-misc.list": {
@@ -92,19 +92,19 @@
       "rules": 0
     },
     "routing-dns-providers.yaml": {
-      "bytes": 3391689,
-      "sha256": "b6733794fb2a339a9d942a1441bafc04cc8edf03bfaeb1e220d7ddd48a395d6f",
-      "rules": 135458
+      "bytes": 3390020,
+      "sha256": "9b8accbfe02df2887dfed612f31be298ab2ea1b9f12f0f5a411ae9fab2c69d1d",
+      "rules": 135391
     },
     "routing-expanded-fragment.yaml": {
-      "bytes": 5372982,
-      "sha256": "7d5d13867a8ffb7fb91f4288df85708e71c1d2062544dc05bf2aa8cf62c25f11",
-      "rules": 140990
+      "bytes": 5371536,
+      "sha256": "f474df9df2ca997896b8bda915f10001006950bbeffb25e21bc86ced828685f6",
+      "rules": 140945
     },
     "routing-expanded-rules.yaml": {
-      "bytes": 5372998,
-      "sha256": "a1d43b32cdccb7355c16b3f6fd46f3af58a96f559ff850b92db16f2533a82648",
-      "rules": 140991
+      "bytes": 5371552,
+      "sha256": "4326d4d2e79920fd15930112c71a5ca54823755c8508c15293b5c05e4d78bebe",
+      "rules": 140946
     },
     "top-direct.list": {
       "bytes": 20563,
