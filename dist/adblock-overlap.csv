@@ -631,7 +631,6 @@ direct,"DOMAIN-SUFFIX,irs01.com",DIRECT,"DOMAIN-SUFFIX,irs01.com",REJECT
 direct,"DOMAIN-SUFFIX,irs03.com",DIRECT,"DOMAIN-SUFFIX,irs03.com",REJECT
 direct,"DOMAIN-SUFFIX,iscrv.com",DIRECT,"DOMAIN-SUFFIX,iscrv.com",REJECT
 direct,"DOMAIN-SUFFIX,jab88.com",DIRECT,"DOMAIN-SUFFIX,jab88.com",REJECT
-direct,"DOMAIN-SUFFIX,jaccsz.com",DIRECT,"DOMAIN-SUFFIX,jaccsz.com",REJECT
 direct,"DOMAIN-SUFFIX,jbsy20riz9.com",DIRECT,"DOMAIN-SUFFIX,jbsy20riz9.com",REJECT
 direct,"DOMAIN-SUFFIX,jddaw.com",DIRECT,"DOMAIN-SUFFIX,jddaw.com",REJECT
 direct,"DOMAIN-SUFFIX,jesgoo.com",DIRECT,"DOMAIN-SUFFIX,jesgoo.com",REJECT
@@ -681,7 +680,6 @@ direct,"DOMAIN-SUFFIX,lnk0.com",DIRECT,"DOMAIN-SUFFIX,lnk0.com",REJECT
 direct,"DOMAIN-SUFFIX,logoshejishi.com",DIRECT,"DOMAIN-SUFFIX,logoshejishi.com",REJECT
 direct,"DOMAIN-SUFFIX,looyu.com",DIRECT,"DOMAIN-SUFFIX,looyu.com",REJECT
 direct,"DOMAIN-SUFFIX,lrswl.com",DIRECT,"DOMAIN-SUFFIX,lrswl.com",REJECT
-direct,"DOMAIN-SUFFIX,ltdzz.com",DIRECT,"DOMAIN-SUFFIX,ltdzz.com",REJECT
 direct,"DOMAIN-SUFFIX,ludashi.com",DIRECT,"DOMAIN-SUFFIX,ludashi.com",REJECT
 direct,"DOMAIN-SUFFIX,luyouxia.net",DIRECT,"DOMAIN-SUFFIX,luyouxia.net",REJECT
 direct,"DOMAIN-SUFFIX,lydownload.net",DIRECT,"DOMAIN-SUFFIX,lydownload.net",REJECT
@@ -826,6 +824,7 @@ direct,"DOMAIN-SUFFIX,tjfytech.com",DIRECT,"DOMAIN-SUFFIX,tjfytech.com",REJECT
 direct,"DOMAIN-SUFFIX,tjj.com",DIRECT,"DOMAIN-SUFFIX,tjj.com",REJECT
 direct,"DOMAIN-SUFFIX,tjsptech.com",DIRECT,"DOMAIN-SUFFIX,tjsptech.com",REJECT
 direct,"DOMAIN-SUFFIX,tk.anythinktech.com",DIRECT,"DOMAIN-SUFFIX,anythinktech.com",REJECT
+direct,"DOMAIN-SUFFIX,tkll12131nb.com",DIRECT,"DOMAIN-SUFFIX,tkll12131nb.com",REJECT
 direct,"DOMAIN-SUFFIX,tobsnssdk.com",DIRECT,"DOMAIN-SUFFIX,tobsnssdk.com",REJECT
 direct,"DOMAIN-SUFFIX,tongdun.net",DIRECT,"DOMAIN-SUFFIX,tongdun.net",REJECT
 direct,"DOMAIN-SUFFIX,tongjiniao.com",DIRECT,"DOMAIN-SUFFIX,tongjiniao.com",REJECT
@@ -882,8 +881,10 @@ direct,"DOMAIN-SUFFIX,webterren.com",DIRECT,"DOMAIN-SUFFIX,webterren.com",REJECT
 direct,"DOMAIN-SUFFIX,weidianyuedu.com",DIRECT,"DOMAIN-SUFFIX,weidianyuedu.com",REJECT
 direct,"DOMAIN-SUFFIX,weilayun.com",DIRECT,"DOMAIN-SUFFIX,weilayun.com",REJECT
 direct,"DOMAIN-SUFFIX,weitietl.com",DIRECT,"DOMAIN-SUFFIX,weitietl.com",REJECT
+direct,"DOMAIN-SUFFIX,wifi33.com",DIRECT,"DOMAIN-SUFFIX,wifi33.com",REJECT
 direct,"DOMAIN-SUFFIX,winbaicai.com",DIRECT,"DOMAIN-SUFFIX,winbaicai.com",REJECT
 direct,"DOMAIN-SUFFIX,wiyun.com",DIRECT,"DOMAIN-SUFFIX,wiyun.com",REJECT
+direct,"DOMAIN-SUFFIX,wjxcdn.com",DIRECT,"DOMAIN-SUFFIX,wjxcdn.com",REJECT
 direct,"DOMAIN-SUFFIX,wkanx.com",DIRECT,"DOMAIN-SUFFIX,wkanx.com",REJECT
 direct,"DOMAIN-SUFFIX,wkzw.me",DIRECT,"DOMAIN-SUFFIX,wkzw.me",REJECT
 direct,"DOMAIN-SUFFIX,wndj.net",DIRECT,"DOMAIN-SUFFIX,wndj.net",REJECT
@@ -923,6 +924,7 @@ direct,"DOMAIN-SUFFIX,ydmob.com",DIRECT,"DOMAIN-SUFFIX,ydmob.com",REJECT
 direct,"DOMAIN-SUFFIX,yeql3hzbd.com",DIRECT,"DOMAIN-SUFFIX,yeql3hzbd.com",REJECT
 direct,"DOMAIN-SUFFIX,yfanads.com",DIRECT,"DOMAIN-SUFFIX,yfanads.com",REJECT
 direct,"DOMAIN-SUFFIX,yhz18.com",DIRECT,"DOMAIN-SUFFIX,yhz18.com",REJECT
+direct,"DOMAIN-SUFFIX,yidu.cc",DIRECT,"DOMAIN-SUFFIX,yidu.cc",REJECT
 direct,"DOMAIN-SUFFIX,yihubaiying.com",DIRECT,"DOMAIN-SUFFIX,yihubaiying.com",REJECT
 direct,"DOMAIN-SUFFIX,yijifen.com",DIRECT,"DOMAIN-SUFFIX,yijifen.com",REJECT
 direct,"DOMAIN-SUFFIX,yijirecovery.com",DIRECT,"DOMAIN-SUFFIX,yijirecovery.com",REJECT
@@ -930,6 +932,7 @@ direct,"DOMAIN-SUFFIX,yiqifa.com",DIRECT,"DOMAIN-SUFFIX,yiqifa.com",REJECT
 direct,"DOMAIN-SUFFIX,yiwk.com",DIRECT,"DOMAIN-SUFFIX,yiwk.com",REJECT
 direct,"DOMAIN-SUFFIX,ymapp.com",DIRECT,"DOMAIN-SUFFIX,ymapp.com",REJECT
 direct,"DOMAIN-SUFFIX,ymmobi.com",DIRECT,"DOMAIN-SUFFIX,ymmobi.com",REJECT
+direct,"DOMAIN-SUFFIX,ynztzh.com",DIRECT,"DOMAIN-SUFFIX,ynztzh.com",REJECT
 direct,"DOMAIN-SUFFIX,yocvn.com",DIRECT,"DOMAIN-SUFFIX,yocvn.com",REJECT
 direct,"DOMAIN-SUFFIX,yodo1.com",DIRECT,"DOMAIN-SUFFIX,yodo1.com",REJECT
 direct,"DOMAIN-SUFFIX,youmi.net",DIRECT,"DOMAIN-SUFFIX,youmi.net",REJECT
@@ -947,6 +950,7 @@ direct,"DOMAIN-SUFFIX,yxwg21lyyn.com",DIRECT,"DOMAIN-SUFFIX,yxwg21lyyn.com",REJE
 direct,"DOMAIN-SUFFIX,zamplus.com",DIRECT,"DOMAIN-SUFFIX,zamplus.com",REJECT
 direct,"DOMAIN-SUFFIX,zantainet.com",DIRECT,"DOMAIN-SUFFIX,zantainet.com",REJECT
 direct,"DOMAIN-SUFFIX,zbhuafx.com",DIRECT,"DOMAIN-SUFFIX,zbhuafx.com",REJECT
+direct,"DOMAIN-SUFFIX,zhantai.com",DIRECT,"DOMAIN-SUFFIX,zhantai.com",REJECT
 direct,"DOMAIN-SUFFIX,zhanzhang.net",DIRECT,"DOMAIN-SUFFIX,zhanzhang.net",REJECT
 direct,"DOMAIN-SUFFIX,zhiziyun.com",DIRECT,"DOMAIN-SUFFIX,zhiziyun.com",REJECT
 direct,"DOMAIN-SUFFIX,zhongguociwang.com",DIRECT,"DOMAIN-SUFFIX,zhongguociwang.com",REJECT
