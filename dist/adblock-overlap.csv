@@ -76,6 +76,7 @@ proxy,"DOMAIN-SUFFIX,bbc-reporting-api.app",PROXY,"DOMAIN-SUFFIX,bbc-reporting-a
 proxy,"DOMAIN-SUFFIX,bbthat.com",PROXY,"DOMAIN-SUFFIX,bbthat.com",REJECT
 proxy,"DOMAIN-SUFFIX,beget.tech",PROXY,"DOMAIN-SUFFIX,beget.tech",REJECT
 proxy,"DOMAIN-SUFFIX,bestsrv.de",PROXY,"DOMAIN-SUFFIX,bestsrv.de",REJECT
+proxy,"DOMAIN-SUFFIX,bibox.com",PROXY,"DOMAIN-SUFFIX,bibox.com",REJECT
 proxy,"DOMAIN-SUFFIX,bimbim.com",PROXY,"DOMAIN-SUFFIX,bimbim.com",REJECT
 proxy,"DOMAIN-SUFFIX,bizographics.com",PROXY,"DOMAIN-SUFFIX,bizographics.com",REJECT
 proxy,"DOMAIN-SUFFIX,blinkx.com",PROXY,"DOMAIN-SUFFIX,blinkx.com",REJECT
@@ -251,7 +252,6 @@ proxy,"DOMAIN-SUFFIX,vkcdnservice.com",PROXY,"DOMAIN-SUFFIX,vkcdnservice.com",RE
 proxy,"DOMAIN-SUFFIX,w3s.link",PROXY,"DOMAIN-SUFFIX,w3s.link",REJECT
 proxy,"DOMAIN-SUFFIX,watchmygf.net",PROXY,"DOMAIN-SUFFIX,watchmygf.net",REJECT
 proxy,"DOMAIN-SUFFIX,watchmygf.to",PROXY,"DOMAIN-SUFFIX,watchmygf.to",REJECT
-proxy,"DOMAIN-SUFFIX,whitesaas.com",PROXY,"DOMAIN-SUFFIX,whitesaas.com",REJECT
 proxy,"DOMAIN-SUFFIX,wo.tc",PROXY,"DOMAIN-SUFFIX,wo.tc",REJECT
 proxy,"DOMAIN-SUFFIX,wowpornlist.xyz",PROXY,"DOMAIN-SUFFIX,wowpornlist.xyz",REJECT
 proxy,"DOMAIN-SUFFIX,www.destinationurl.com",PROXY,"DOMAIN-SUFFIX,www.destinationurl.com",REJECT
@@ -613,7 +613,6 @@ direct,"DOMAIN-SUFFIX,idd1.com",DIRECT,"DOMAIN-SUFFIX,idd1.com",REJECT
 direct,"DOMAIN-SUFFIX,idmchina.net",DIRECT,"DOMAIN-SUFFIX,idmchina.net",REJECT
 direct,"DOMAIN-SUFFIX,ieeod0.com",DIRECT,"DOMAIN-SUFFIX,ieeod0.com",REJECT
 direct,"DOMAIN-SUFFIX,iemiq.com",DIRECT,"DOMAIN-SUFFIX,iemiq.com",REJECT
-direct,"DOMAIN-SUFFIX,ietheivaicai.com",DIRECT,"DOMAIN-SUFFIX,ietheivaicai.com",REJECT
 direct,"DOMAIN-SUFFIX,ifawj9hvvl.com",DIRECT,"DOMAIN-SUFFIX,ifawj9hvvl.com",REJECT
 direct,"DOMAIN-SUFFIX,igexin.com",DIRECT,"DOMAIN-SUFFIX,igexin.com",REJECT
 direct,"DOMAIN-SUFFIX,ijinshan.com",DIRECT,"DOMAIN-SUFFIX,ijinshan.com",REJECT
@@ -631,6 +630,7 @@ direct,"DOMAIN-SUFFIX,irs01.com",DIRECT,"DOMAIN-SUFFIX,irs01.com",REJECT
 direct,"DOMAIN-SUFFIX,irs03.com",DIRECT,"DOMAIN-SUFFIX,irs03.com",REJECT
 direct,"DOMAIN-SUFFIX,iscrv.com",DIRECT,"DOMAIN-SUFFIX,iscrv.com",REJECT
 direct,"DOMAIN-SUFFIX,jab88.com",DIRECT,"DOMAIN-SUFFIX,jab88.com",REJECT
+direct,"DOMAIN-SUFFIX,jaccsz.com",DIRECT,"DOMAIN-SUFFIX,jaccsz.com",REJECT
 direct,"DOMAIN-SUFFIX,jbsy20riz9.com",DIRECT,"DOMAIN-SUFFIX,jbsy20riz9.com",REJECT
 direct,"DOMAIN-SUFFIX,jddaw.com",DIRECT,"DOMAIN-SUFFIX,jddaw.com",REJECT
 direct,"DOMAIN-SUFFIX,jesgoo.com",DIRECT,"DOMAIN-SUFFIX,jesgoo.com",REJECT
@@ -674,7 +674,6 @@ direct,"DOMAIN-SUFFIX,lingsiqiwu.com",DIRECT,"DOMAIN-SUFFIX,lingsiqiwu.com",REJE
 direct,"DOMAIN-SUFFIX,linkhaitao.com",DIRECT,"DOMAIN-SUFFIX,linkhaitao.com",REJECT
 direct,"DOMAIN-SUFFIX,lishibu.com",DIRECT,"DOMAIN-SUFFIX,lishibu.com",REJECT
 direct,"DOMAIN-SUFFIX,litchiads.com",DIRECT,"DOMAIN-SUFFIX,litchiads.com",REJECT
-direct,"DOMAIN-SUFFIX,lkme.cc",DIRECT,"DOMAIN-SUFFIX,lkme.cc",REJECT
 direct,"DOMAIN-SUFFIX,lls11100ko.com",DIRECT,"DOMAIN-SUFFIX,lls11100ko.com",REJECT
 direct,"DOMAIN-SUFFIX,lnk0.com",DIRECT,"DOMAIN-SUFFIX,lnk0.com",REJECT
 direct,"DOMAIN-SUFFIX,logoshejishi.com",DIRECT,"DOMAIN-SUFFIX,logoshejishi.com",REJECT
