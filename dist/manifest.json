@@ -47,13 +47,13 @@
       "rules": null
     },
     "direct-domains.list": {
-      "bytes": 1578310,
-      "sha256": "a4b3b40453860b40f0e5bf39dc5b59c6f8206c44461decdf35392e30fa3f69f4",
-      "rules": 108285
+      "bytes": 1577735,
+      "sha256": "f0247616ac5e72883220109d417d50230fe638f1b0a639df323d8f3ea87d4091",
+      "rules": 108247
     },
     "direct-domains.mrs": {
-      "bytes": 517675,
-      "sha256": "a01860c833cb62333d22b5bf101d41bbfa567788638c6df6893e7d4acf2a7c62",
+      "bytes": 517523,
+      "sha256": "59ebd27ffca7712e60cf2e3ac1927607cc2424ebf91a5c22d10d7158449bb42f",
       "rules": null
     },
     "direct-misc.list": {
@@ -92,19 +92,19 @@
       "rules": 0
     },
     "routing-dns-providers.yaml": {
-      "bytes": 3387888,
-      "sha256": "df2feb21b6b96ef2732acf9bfd6deafcbe2af8ae7e889f5a837ea295a70ea076",
-      "rules": 135306
+      "bytes": 3386933,
+      "sha256": "3ffc72c47f6c002133f93023ab08be9841bfc9abe8ea0fe73879a90ac66470b3",
+      "rules": 135268
     },
     "routing-expanded-fragment.yaml": {
-      "bytes": 5368628,
-      "sha256": "4f925cdd934455aff83ace959038b66f4f773aa4c899936d56dfef0f573fd5ae",
-      "rules": 140867
+      "bytes": 5367179,
+      "sha256": "c5329372493105eb76de211cdf732df490931a892c06607159dbe17db148a5bb",
+      "rules": 140829
     },
     "routing-expanded-rules.yaml": {
-      "bytes": 5368644,
-      "sha256": "1a79f00b2b76621f2ec35afd8b8f75588c56467ece425dd1c1bc77e8c3e1f3cd",
-      "rules": 140868
+      "bytes": 5367195,
+      "sha256": "8583be320491fa313d9bd5ba958bdae34c98049e1ea7da5f1b0849fb05fe7e17",
+      "rules": 140830
     },
     "top-direct.list": {
       "bytes": 20563,
