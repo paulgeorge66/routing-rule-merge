@@ -252,6 +252,7 @@ proxy,"DOMAIN-SUFFIX,vkcdnservice.com",PROXY,"DOMAIN-SUFFIX,vkcdnservice.com",RE
 proxy,"DOMAIN-SUFFIX,w3s.link",PROXY,"DOMAIN-SUFFIX,w3s.link",REJECT
 proxy,"DOMAIN-SUFFIX,watchmygf.net",PROXY,"DOMAIN-SUFFIX,watchmygf.net",REJECT
 proxy,"DOMAIN-SUFFIX,watchmygf.to",PROXY,"DOMAIN-SUFFIX,watchmygf.to",REJECT
+proxy,"DOMAIN-SUFFIX,whitesaas.com",PROXY,"DOMAIN-SUFFIX,whitesaas.com",REJECT
 proxy,"DOMAIN-SUFFIX,wo.tc",PROXY,"DOMAIN-SUFFIX,wo.tc",REJECT
 proxy,"DOMAIN-SUFFIX,wowpornlist.xyz",PROXY,"DOMAIN-SUFFIX,wowpornlist.xyz",REJECT
 proxy,"DOMAIN-SUFFIX,www.destinationurl.com",PROXY,"DOMAIN-SUFFIX,www.destinationurl.com",REJECT
@@ -613,6 +614,7 @@ direct,"DOMAIN-SUFFIX,idd1.com",DIRECT,"DOMAIN-SUFFIX,idd1.com",REJECT
 direct,"DOMAIN-SUFFIX,idmchina.net",DIRECT,"DOMAIN-SUFFIX,idmchina.net",REJECT
 direct,"DOMAIN-SUFFIX,ieeod0.com",DIRECT,"DOMAIN-SUFFIX,ieeod0.com",REJECT
 direct,"DOMAIN-SUFFIX,iemiq.com",DIRECT,"DOMAIN-SUFFIX,iemiq.com",REJECT
+direct,"DOMAIN-SUFFIX,ietheivaicai.com",DIRECT,"DOMAIN-SUFFIX,ietheivaicai.com",REJECT
 direct,"DOMAIN-SUFFIX,ifawj9hvvl.com",DIRECT,"DOMAIN-SUFFIX,ifawj9hvvl.com",REJECT
 direct,"DOMAIN-SUFFIX,igexin.com",DIRECT,"DOMAIN-SUFFIX,igexin.com",REJECT
 direct,"DOMAIN-SUFFIX,ijinshan.com",DIRECT,"DOMAIN-SUFFIX,ijinshan.com",REJECT
@@ -674,6 +676,7 @@ direct,"DOMAIN-SUFFIX,lingsiqiwu.com",DIRECT,"DOMAIN-SUFFIX,lingsiqiwu.com",REJE
 direct,"DOMAIN-SUFFIX,linkhaitao.com",DIRECT,"DOMAIN-SUFFIX,linkhaitao.com",REJECT
 direct,"DOMAIN-SUFFIX,lishibu.com",DIRECT,"DOMAIN-SUFFIX,lishibu.com",REJECT
 direct,"DOMAIN-SUFFIX,litchiads.com",DIRECT,"DOMAIN-SUFFIX,litchiads.com",REJECT
+direct,"DOMAIN-SUFFIX,lkme.cc",DIRECT,"DOMAIN-SUFFIX,lkme.cc",REJECT
 direct,"DOMAIN-SUFFIX,lls11100ko.com",DIRECT,"DOMAIN-SUFFIX,lls11100ko.com",REJECT
 direct,"DOMAIN-SUFFIX,lnk0.com",DIRECT,"DOMAIN-SUFFIX,lnk0.com",REJECT
 direct,"DOMAIN-SUFFIX,logoshejishi.com",DIRECT,"DOMAIN-SUFFIX,logoshejishi.com",REJECT
@@ -880,6 +883,7 @@ direct,"DOMAIN-SUFFIX,webterren.com",DIRECT,"DOMAIN-SUFFIX,webterren.com",REJECT
 direct,"DOMAIN-SUFFIX,weidianyuedu.com",DIRECT,"DOMAIN-SUFFIX,weidianyuedu.com",REJECT
 direct,"DOMAIN-SUFFIX,weilayun.com",DIRECT,"DOMAIN-SUFFIX,weilayun.com",REJECT
 direct,"DOMAIN-SUFFIX,weitietl.com",DIRECT,"DOMAIN-SUFFIX,weitietl.com",REJECT
+direct,"DOMAIN-SUFFIX,weplayer.cc",DIRECT,"DOMAIN-SUFFIX,weplayer.cc",REJECT
 direct,"DOMAIN-SUFFIX,wifi33.com",DIRECT,"DOMAIN-SUFFIX,wifi33.com",REJECT
 direct,"DOMAIN-SUFFIX,winbaicai.com",DIRECT,"DOMAIN-SUFFIX,winbaicai.com",REJECT
 direct,"DOMAIN-SUFFIX,wiyun.com",DIRECT,"DOMAIN-SUFFIX,wiyun.com",REJECT
