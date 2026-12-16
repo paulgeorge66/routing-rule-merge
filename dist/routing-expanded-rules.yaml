@@ -48,6 +48,7 @@
   - DOMAIN-SUFFIX,openai.com,PROXY
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,PROXY
   - DOMAIN-SUFFIX,openai.org,PROXY
+  - DOMAIN-SUFFIX,openaifoundation.org,PROXY
   - DOMAIN-SUFFIX,openaimerge.com,PROXY
   - DOMAIN-SUFFIX,photos.live.com,PROXY
   - DOMAIN-SUFFIX,play-apps-features.googleusercontent.com,PROXY
