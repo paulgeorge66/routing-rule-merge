@@ -277,7 +277,6 @@ proxy,"DOMAIN-SUFFIX,unblocksit.es",PROXY,"DOMAIN-SUFFIX,unblocksit.es",REJECT
 proxy,"DOMAIN-SUFFIX,urasma.com",PROXY,"DOMAIN-SUFFIX,urasma.com",REJECT
 proxy,"DOMAIN-SUFFIX,urchin.com",PROXY,"DOMAIN-SUFFIX,urchin.com",REJECT
 proxy,"DOMAIN-SUFFIX,usocial.pro",PROXY,"DOMAIN-SUFFIX,usocial.pro",REJECT
-proxy,"DOMAIN-SUFFIX,verizonmedia.com",PROXY,"DOMAIN-SUFFIX,verizonmedia.com",REJECT
 proxy,"DOMAIN-SUFFIX,vid.me",PROXY,"DOMAIN-SUFFIX,vid.me",REJECT
 proxy,"DOMAIN-SUFFIX,vkcdnservice.com",PROXY,"DOMAIN-SUFFIX,vkcdnservice.com",REJECT
 proxy,"DOMAIN-SUFFIX,w3s.link",PROXY,"DOMAIN-SUFFIX,w3s.link",REJECT
@@ -304,6 +303,7 @@ proxy,"DOMAIN-SUFFIX,z-lib.io",PROXY,"DOMAIN-SUFFIX,z-lib.io",REJECT
 direct,"DOMAIN-SUFFIX,027dir.com",DIRECT,"DOMAIN-SUFFIX,027dir.com",REJECT
 direct,"DOMAIN-SUFFIX,0575bbs.com",DIRECT,"DOMAIN-SUFFIX,0575bbs.com",REJECT
 direct,"DOMAIN-SUFFIX,0597kk.com",DIRECT,"DOMAIN-SUFFIX,0597kk.com",REJECT
+direct,"DOMAIN-SUFFIX,1000uc.com",DIRECT,"DOMAIN-SUFFIX,1000uc.com",REJECT
 direct,"DOMAIN-SUFFIX,1133.cc",DIRECT,"DOMAIN-SUFFIX,1133.cc",REJECT
 direct,"DOMAIN-SUFFIX,163ns.com",DIRECT,"DOMAIN-SUFFIX,163ns.com",REJECT
 direct,"DOMAIN-SUFFIX,165tchuang.com",DIRECT,"DOMAIN-SUFFIX,165tchuang.com",REJECT
@@ -718,6 +718,7 @@ direct,"DOMAIN-SUFFIX,offerstrack.net",DIRECT,"DOMAIN-SUFFIX,offerstrack.net",RE
 direct,"DOMAIN-SUFFIX,oneapm.com",DIRECT,"DOMAIN-SUFFIX,oneapm.com",REJECT
 direct,"DOMAIN-SUFFIX,onelnk.com",DIRECT,"DOMAIN-SUFFIX,onelnk.com",REJECT
 direct,"DOMAIN-SUFFIX,onezapp.com",DIRECT,"DOMAIN-SUFFIX,onezapp.com",REJECT
+direct,"DOMAIN-SUFFIX,onlinedown.net",DIRECT,"DOMAIN-SUFFIX,onlinedown.net",REJECT
 direct,"DOMAIN-SUFFIX,ooniu.com",DIRECT,"DOMAIN-SUFFIX,ooniu.com",REJECT
 direct,"DOMAIN-SUFFIX,openinstall.com",DIRECT,"DOMAIN-SUFFIX,openinstall.com",REJECT
 direct,"DOMAIN-SUFFIX,openinstall.io",DIRECT,"DOMAIN-SUFFIX,openinstall.io",REJECT
@@ -738,6 +739,7 @@ direct,"DOMAIN-SUFFIX,penxiangge.com",DIRECT,"DOMAIN-SUFFIX,penxiangge.com",REJE
 direct,"DOMAIN-SUFFIX,pglstatp-toutiao.com",DIRECT,"DOMAIN-SUFFIX,pglstatp-toutiao.com",REJECT
 direct,"DOMAIN-SUFFIX,photozoomchina.com",DIRECT,"DOMAIN-SUFFIX,photozoomchina.com",REJECT
 direct,"DOMAIN-SUFFIX,play-analytics.com",DIRECT,"DOMAIN-SUFFIX,play-analytics.com",REJECT
+direct,"DOMAIN-SUFFIX,po1c0tw4b2.com",DIRECT,"DOMAIN-SUFFIX,po1c0tw4b2.com",REJECT
 direct,"DOMAIN-SUFFIX,pop800.com",DIRECT,"DOMAIN-SUFFIX,pop800.com",REJECT
 direct,"DOMAIN-SUFFIX,ptmind.com",DIRECT,"DOMAIN-SUFFIX,ptmind.com",REJECT
 direct,"DOMAIN-SUFFIX,puata.info",DIRECT,"DOMAIN-SUFFIX,puata.info",REJECT
