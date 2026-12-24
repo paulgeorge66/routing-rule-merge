@@ -267,6 +267,7 @@ proxy,"DOMAIN-SUFFIX,stripchat.com",PROXY,"DOMAIN-SUFFIX,stripchat.com",REJECT
 proxy,"DOMAIN-SUFFIX,supersrv.de",PROXY,"DOMAIN-SUFFIX,supersrv.de",REJECT
 proxy,"DOMAIN-SUFFIX,taboola.com",PROXY,"DOMAIN-SUFFIX,taboola.com",REJECT
 proxy,"DOMAIN-SUFFIX,taradinhos.com",PROXY,"DOMAIN-SUFFIX,taradinhos.com",REJECT
+proxy,"DOMAIN-SUFFIX,teamskeet.com",PROXY,"DOMAIN-SUFFIX,teamskeet.com",REJECT
 proxy,"DOMAIN-SUFFIX,telega.me",PROXY,"DOMAIN-SUFFIX,telega.me",REJECT
 proxy,"DOMAIN-SUFFIX,tellapart.com",PROXY,"DOMAIN-SUFFIX,tellapart.com",REJECT
 proxy,"DOMAIN-SUFFIX,thri.xxx",PROXY,"DOMAIN-SUFFIX,thri.xxx",REJECT
