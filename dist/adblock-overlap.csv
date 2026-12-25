@@ -282,6 +282,7 @@ proxy,"DOMAIN-SUFFIX,unblocksit.es",PROXY,"DOMAIN-SUFFIX,unblocksit.es",REJECT
 proxy,"DOMAIN-SUFFIX,urasma.com",PROXY,"DOMAIN-SUFFIX,urasma.com",REJECT
 proxy,"DOMAIN-SUFFIX,urchin.com",PROXY,"DOMAIN-SUFFIX,urchin.com",REJECT
 proxy,"DOMAIN-SUFFIX,usocial.pro",PROXY,"DOMAIN-SUFFIX,usocial.pro",REJECT
+proxy,"DOMAIN-SUFFIX,vercel-analytics.com",PROXY,"DOMAIN-SUFFIX,vercel-analytics.com",REJECT
 proxy,"DOMAIN-SUFFIX,vid.me",PROXY,"DOMAIN-SUFFIX,vid.me",REJECT
 proxy,"DOMAIN-SUFFIX,vkcdnservice.com",PROXY,"DOMAIN-SUFFIX,vkcdnservice.com",REJECT
 proxy,"DOMAIN-SUFFIX,w3s.link",PROXY,"DOMAIN-SUFFIX,w3s.link",REJECT
@@ -723,6 +724,7 @@ direct,"DOMAIN-SUFFIX,openinstall.com",DIRECT,"DOMAIN-SUFFIX,openinstall.com",RE
 direct,"DOMAIN-SUFFIX,openinstall.io",DIRECT,"DOMAIN-SUFFIX,openinstall.io",REJECT
 direct,"DOMAIN-SUFFIX,optimix.asia",DIRECT,"DOMAIN-SUFFIX,optimix.asia",REJECT
 direct,"DOMAIN-SUFFIX,oshoplive.com",DIRECT,"DOMAIN-SUFFIX,oshoplive.com",REJECT
+direct,"DOMAIN-SUFFIX,oupeng.com",DIRECT,"DOMAIN-SUFFIX,oupeng.com",REJECT
 direct,"DOMAIN-SUFFIX,ouyaoxiazai.com",DIRECT,"DOMAIN-SUFFIX,ouyaoxiazai.com",REJECT
 direct,"DOMAIN-SUFFIX,oyz61nhz8.com",DIRECT,"DOMAIN-SUFFIX,oyz61nhz8.com",REJECT
 direct,"DOMAIN-SUFFIX,p2cdn.com",DIRECT,"DOMAIN-SUFFIX,p2cdn.com",REJECT
