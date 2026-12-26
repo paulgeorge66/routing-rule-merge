@@ -73,6 +73,7 @@ proxy,"DOMAIN-SUFFIX,aoxx69.net",PROXY,"DOMAIN-SUFFIX,aoxx69.net",REJECT
 proxy,"DOMAIN-SUFFIX,app-ads-services.com",PROXY,"DOMAIN-SUFFIX,app-ads-services.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-analytics-services-att.com",PROXY,"DOMAIN-SUFFIX,app-analytics-services-att.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-analytics-services.com",PROXY,"DOMAIN-SUFFIX,app-analytics-services.com",REJECT
+proxy,"DOMAIN-SUFFIX,app-measurement-cn.com",PROXY,"DOMAIN-SUFFIX,app-measurement-cn.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-measurement.com",PROXY,"DOMAIN-SUFFIX,app-measurement.com",REJECT
 proxy,"DOMAIN-SUFFIX,appconsent.io",PROXY,"DOMAIN-SUFFIX,appconsent.io",REJECT
 proxy,"DOMAIN-SUFFIX,apps5.oingo.com",PROXY,"DOMAIN-SUFFIX,apps5.oingo.com",REJECT
@@ -426,6 +427,7 @@ direct,"DOMAIN-SUFFIX,adwo.com",DIRECT,"DOMAIN-SUFFIX,adwo.com",REJECT
 direct,"DOMAIN-SUFFIX,adxvip.com",DIRECT,"DOMAIN-SUFFIX,adxvip.com",REJECT
 direct,"DOMAIN-SUFFIX,adyun.com",DIRECT,"DOMAIN-SUFFIX,adyun.com",REJECT
 direct,"DOMAIN-SUFFIX,aiclk.com",DIRECT,"DOMAIN-SUFFIX,aiclk.com",REJECT
+direct,"DOMAIN-SUFFIX,ainb12251zh.com",DIRECT,"DOMAIN-SUFFIX,ainb12251zh.com",REJECT
 direct,"DOMAIN-SUFFIX,aivaylaco.com",DIRECT,"DOMAIN-SUFFIX,aivaylaco.com",REJECT
 direct,"DOMAIN-SUFFIX,aiwanma99.com",DIRECT,"DOMAIN-SUFFIX,aiwanma99.com",REJECT
 direct,"DOMAIN-SUFFIX,aiwei365.net",DIRECT,"DOMAIN-SUFFIX,aiwei365.net",REJECT
@@ -451,6 +453,7 @@ direct,"DOMAIN-SUFFIX,banmamedia.com",DIRECT,"DOMAIN-SUFFIX,banmamedia.com",REJE
 direct,"DOMAIN-SUFFIX,bartender.cc",DIRECT,"DOMAIN-SUFFIX,bartender.cc",REJECT
 direct,"DOMAIN-SUFFIX,bayescom.com",DIRECT,"DOMAIN-SUFFIX,bayescom.com",REJECT
 direct,"DOMAIN-SUFFIX,beizi.biz",DIRECT,"DOMAIN-SUFFIX,beizi.biz",REJECT
+direct,"DOMAIN-SUFFIX,bengbeng.com",DIRECT,"DOMAIN-SUFFIX,bengbeng.com",REJECT
 direct,"DOMAIN-SUFFIX,betterzipcn.com",DIRECT,"DOMAIN-SUFFIX,betterzipcn.com",REJECT
 direct,"DOMAIN-SUFFIX,beyondcompare.cc",DIRECT,"DOMAIN-SUFFIX,beyondcompare.cc",REJECT
 direct,"DOMAIN-SUFFIX,bianxian.com",DIRECT,"DOMAIN-SUFFIX,bianxian.com",REJECT
@@ -788,6 +791,7 @@ direct,"DOMAIN-SUFFIX,smucdn.com",DIRECT,"DOMAIN-SUFFIX,smucdn.com",REJECT
 direct,"DOMAIN-SUFFIX,soarpower.com",DIRECT,"DOMAIN-SUFFIX,soarpower.com",REJECT
 direct,"DOMAIN-SUFFIX,sobot.com",DIRECT,"DOMAIN-SUFFIX,sobot.com",REJECT
 direct,"DOMAIN-SUFFIX,social-touch.com",DIRECT,"DOMAIN-SUFFIX,social-touch.com",REJECT
+direct,"DOMAIN-SUFFIX,solitaire47.com",DIRECT,"DOMAIN-SUFFIX,solitaire47.com",REJECT
 direct,"DOMAIN-SUFFIX,soperson.com",DIRECT,"DOMAIN-SUFFIX,soperson.com",REJECT
 direct,"DOMAIN-SUFFIX,spst2.com",DIRECT,"DOMAIN-SUFFIX,spst2.com",REJECT
 direct,"DOMAIN-SUFFIX,star8.net",DIRECT,"DOMAIN-SUFFIX,star8.net",REJECT
