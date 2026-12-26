@@ -278,6 +278,7 @@ proxy,"DOMAIN-SUFFIX,twittercounter.com",PROXY,"DOMAIN-SUFFIX,twittercounter.com
 proxy,"DOMAIN-SUFFIX,twttr.com",PROXY,"DOMAIN-SUFFIX,twttr.com",REJECT
 proxy,"DOMAIN-SUFFIX,uimserv.net",PROXY,"DOMAIN-SUFFIX,uimserv.net",REJECT
 proxy,"DOMAIN-SUFFIX,ukit.me",PROXY,"DOMAIN-SUFFIX,ukit.me",REJECT
+proxy,"DOMAIN-SUFFIX,ultrasrv.de",PROXY,"DOMAIN-SUFFIX,ultrasrv.de",REJECT
 proxy,"DOMAIN-SUFFIX,unblocksit.es",PROXY,"DOMAIN-SUFFIX,unblocksit.es",REJECT
 proxy,"DOMAIN-SUFFIX,urasma.com",PROXY,"DOMAIN-SUFFIX,urasma.com",REJECT
 proxy,"DOMAIN-SUFFIX,urchin.com",PROXY,"DOMAIN-SUFFIX,urchin.com",REJECT
