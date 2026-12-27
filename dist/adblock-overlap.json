@@ -1,7 +1,7 @@
 {
   "status": "verified",
-  "adblock_sha256": "6556e8861ae5bcc30bcca1fd480ba98f34402eb8a952d4bcd3f0d61004dbab43",
-  "overlaps": 957,
+  "adblock_sha256": "3c3bcb7db8e39513a6f4b73caa4ee3e6be08b677a716cb1d004d2106b9d53503",
+  "overlaps": 956,
   "top_override_overlaps": 11,
   "policy": "REJECT remains first; diagnostic does not add exceptions"
 }

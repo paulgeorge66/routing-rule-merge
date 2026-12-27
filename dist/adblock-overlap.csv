@@ -73,7 +73,6 @@ proxy,"DOMAIN-SUFFIX,aoxx69.net",PROXY,"DOMAIN-SUFFIX,aoxx69.net",REJECT
 proxy,"DOMAIN-SUFFIX,app-ads-services.com",PROXY,"DOMAIN-SUFFIX,app-ads-services.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-analytics-services-att.com",PROXY,"DOMAIN-SUFFIX,app-analytics-services-att.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-analytics-services.com",PROXY,"DOMAIN-SUFFIX,app-analytics-services.com",REJECT
-proxy,"DOMAIN-SUFFIX,app-measurement-cn.com",PROXY,"DOMAIN-SUFFIX,app-measurement-cn.com",REJECT
 proxy,"DOMAIN-SUFFIX,app-measurement.com",PROXY,"DOMAIN-SUFFIX,app-measurement.com",REJECT
 proxy,"DOMAIN-SUFFIX,appconsent.io",PROXY,"DOMAIN-SUFFIX,appconsent.io",REJECT
 proxy,"DOMAIN-SUFFIX,apps5.oingo.com",PROXY,"DOMAIN-SUFFIX,apps5.oingo.com",REJECT
@@ -453,7 +452,6 @@ direct,"DOMAIN-SUFFIX,banmamedia.com",DIRECT,"DOMAIN-SUFFIX,banmamedia.com",REJE
 direct,"DOMAIN-SUFFIX,bartender.cc",DIRECT,"DOMAIN-SUFFIX,bartender.cc",REJECT
 direct,"DOMAIN-SUFFIX,bayescom.com",DIRECT,"DOMAIN-SUFFIX,bayescom.com",REJECT
 direct,"DOMAIN-SUFFIX,beizi.biz",DIRECT,"DOMAIN-SUFFIX,beizi.biz",REJECT
-direct,"DOMAIN-SUFFIX,bengbeng.com",DIRECT,"DOMAIN-SUFFIX,bengbeng.com",REJECT
 direct,"DOMAIN-SUFFIX,betterzipcn.com",DIRECT,"DOMAIN-SUFFIX,betterzipcn.com",REJECT
 direct,"DOMAIN-SUFFIX,beyondcompare.cc",DIRECT,"DOMAIN-SUFFIX,beyondcompare.cc",REJECT
 direct,"DOMAIN-SUFFIX,bianxian.com",DIRECT,"DOMAIN-SUFFIX,bianxian.com",REJECT
@@ -634,6 +632,7 @@ direct,"DOMAIN-SUFFIX,jesgoo.com",DIRECT,"DOMAIN-SUFFIX,jesgoo.com",REJECT
 direct,"DOMAIN-SUFFIX,jiankongbao.com",DIRECT,"DOMAIN-SUFFIX,jiankongbao.com",REJECT
 direct,"DOMAIN-SUFFIX,jiaopei.com",DIRECT,"DOMAIN-SUFFIX,jiaopei.com",REJECT
 direct,"DOMAIN-SUFFIX,jiedaibao.com",DIRECT,"DOMAIN-SUFFIX,jiedaibao.com",REJECT
+direct,"DOMAIN-SUFFIX,jikewan.com",DIRECT,"DOMAIN-SUFFIX,jikewan.com",REJECT
 direct,"DOMAIN-SUFFIX,jinritemai.com",DIRECT,"DOMAIN-SUFFIX,jinritemai.com",REJECT
 direct,"DOMAIN-SUFFIX,jjyx.com",DIRECT,"DOMAIN-SUFFIX,jjyx.com",REJECT
 direct,"DOMAIN-SUFFIX,jm3uvitq0.com",DIRECT,"DOMAIN-SUFFIX,jm3uvitq0.com",REJECT
