@@ -72,18 +72,18 @@
       "rules": null
     },
     "proxy-dns-domains.yaml": {
-      "bytes": 603909,
-      "sha256": "eeddfaba6310a6b7ff2aa1718a0db7a55e6ec5c49cdc5a7d27602da42ab1b92a",
-      "rules": 24837
+      "bytes": 604810,
+      "sha256": "157f636b5840a58c3a60ac3c7e661332d15bfc6c48e247cf2236acfb2c844819",
+      "rules": 24873
     },
     "proxy-domains.list": {
-      "bytes": 403975,
-      "sha256": "6fb4ff9178d852a917e520325bb7bf4e81205e9e91baa6e1bc7a6fecc28fa1eb",
-      "rules": 24783
+      "bytes": 404588,
+      "sha256": "44838204b033d83b45e5b8c305b096189bb310d2400f39a69e6b549433b0b871",
+      "rules": 24819
     },
     "proxy-domains.mrs": {
-      "bytes": 179322,
-      "sha256": "f178d3fa3dddf5bb99a9ab620f10e57e19b35bdae0cf7219a7d0f952ce85777f",
+      "bytes": 179398,
+      "sha256": "a198588b4456c4fc9d02a717eb594d3ac56d2771ad55f3d174650fb6fa25e615",
       "rules": null
     },
     "proxy-misc.list": {
@@ -92,19 +92,19 @@
       "rules": 0
     },
     "routing-dns-providers.yaml": {
-      "bytes": 3386126,
-      "sha256": "738b44ff3519aa1388c09c9543c7da9ba1ce680d1f102ab654684fae554e4d22",
-      "rules": 135249
+      "bytes": 3387099,
+      "sha256": "d6366356d44985bd6c57faaea55dbf78d6318a33962c9ac53e3a5f7b013f951d",
+      "rules": 135285
     },
     "routing-expanded-fragment.yaml": {
-      "bytes": 5365449,
-      "sha256": "2565a2507d3f54ebeb1e69959ddf8fe51b152c9a550f9dc69774290e43389672",
-      "rules": 140783
+      "bytes": 5366854,
+      "sha256": "f0352507b4f027e1cd7c8934e35378e13458fb6321778f18752e5f8a2afc04b8",
+      "rules": 140819
     },
     "routing-expanded-rules.yaml": {
-      "bytes": 5365465,
-      "sha256": "4a0a2198786133b710607df94e794c8e4f2ec677e42523a47dc375d2b343701b",
-      "rules": 140784
+      "bytes": 5366870,
+      "sha256": "f3880fbeef6e830c4213eb3a3972ebfed23fed38112c4e80940a886ed07ae533",
+      "rules": 140820
     },
     "top-direct.list": {
       "bytes": 20563,
@@ -117,5 +117,5 @@
       "rules": 65
     }
   },
-  "degraded": true
+  "degraded": false
 }
