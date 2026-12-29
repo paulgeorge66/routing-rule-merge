@@ -62138,6 +62138,7 @@
   - DOMAIN-SUFFIX,lousj.com,DIRECT
   - DOMAIN-SUFFIX,lousw.com,DIRECT
   - DOMAIN-SUFFIX,louyue.com,DIRECT
+  - DOMAIN-SUFFIX,lovart.ai,DIRECT
   - DOMAIN-SUFFIX,lovcuty.com,DIRECT
   - DOMAIN-SUFFIX,love-freedom.com,DIRECT
   - DOMAIN-SUFFIX,love-math-edu.com,DIRECT
@@ -92859,7 +92860,6 @@
   - DOMAIN-SUFFIX,wanfudaluye.com,DIRECT
   - DOMAIN-SUFFIX,wanfukang.cc,DIRECT
   - DOMAIN-SUFFIX,wanfuqianqiu.com,DIRECT
-  - DOMAIN-SUFFIX,wang,DIRECT
   - DOMAIN-SUFFIX,wang-li.com,DIRECT
   - DOMAIN-SUFFIX,wang-nan.com,DIRECT
   - DOMAIN-SUFFIX,wang-russell.cc,DIRECT
@@ -116053,6 +116053,7 @@
   - DOMAIN,rss.wudifeixue.com,PROXY
   - DOMAIN,rsshub.asailor.org,PROXY
   - DOMAIN,rsshub.email-once.com,PROXY
+  - DOMAIN,rsshub.henry.wang,PROXY
   - DOMAIN,rsshub.isrss.com,PROXY
   - DOMAIN,rsshub.ktachibana.party,PROXY
   - DOMAIN,rsshub.pseudoyu.com,PROXY
@@ -117634,6 +117635,7 @@
   - DOMAIN-SUFFIX,amazonimages.com,PROXY
   - DOMAIN-SUFFIX,amazonlaunchpad.com,PROXY
   - DOMAIN-SUFFIX,amazonliterarypartnership.com,PROXY
+  - DOMAIN-SUFFIX,amazonlumberyard.wang,PROXY
   - DOMAIN-SUFFIX,amazonpay.com,PROXY
   - DOMAIN-SUFFIX,amazonpay.in,PROXY
   - DOMAIN-SUFFIX,amazonprimevideos.com,PROXY
@@ -123474,6 +123476,7 @@
   - DOMAIN-SUFFIX,facebook.shop,PROXY
   - DOMAIN-SUFFIX,facebook.tv,PROXY
   - DOMAIN-SUFFIX,facebook.us,PROXY
+  - DOMAIN-SUFFIX,facebook.wang,PROXY
   - DOMAIN-SUFFIX,facebook123.org,PROXY
   - DOMAIN-SUFFIX,facebook30.com,PROXY
   - DOMAIN-SUFFIX,facebook30.net,PROXY
@@ -129106,7 +129109,6 @@
   - DOMAIN-SUFFIX,lovable.app,PROXY
   - DOMAIN-SUFFIX,lovable.dev,PROXY
   - DOMAIN-SUFFIX,lovableproject.com,PROXY
-  - DOMAIN-SUFFIX,lovart.ai,PROXY
   - DOMAIN-SUFFIX,love-sextoys.co.uk,PROXY
   - DOMAIN-SUFFIX,love4porn.com,PROXY
   - DOMAIN-SUFFIX,love6.tv,PROXY
@@ -137741,6 +137743,7 @@
   - DOMAIN-SUFFIX,v2.hysteria.network,PROXY
   - DOMAIN-SUFFIX,v2ex.co,PROXY
   - DOMAIN-SUFFIX,v2ex.com,PROXY
+  - DOMAIN-SUFFIX,v2ex.pro,PROXY
   - DOMAIN-SUFFIX,v2fly.org,PROXY
   - DOMAIN-SUFFIX,v2ph.com,PROXY
   - DOMAIN-SUFFIX,v2ray.com,PROXY
@@ -140387,11 +140390,16 @@
   - DOMAIN-SUFFIX,youtube.co.id,PROXY
   - DOMAIN-SUFFIX,youtube.co.il,PROXY
   - DOMAIN-SUFFIX,youtube.co.in,PROXY
+  - DOMAIN-SUFFIX,youtube.co.it,PROXY
   - DOMAIN-SUFFIX,youtube.co.jp,PROXY
   - DOMAIN-SUFFIX,youtube.co.ke,PROXY
   - DOMAIN-SUFFIX,youtube.co.kr,PROXY
   - DOMAIN-SUFFIX,youtube.co.ma,PROXY
+  - DOMAIN-SUFFIX,youtube.co.me,PROXY
+  - DOMAIN-SUFFIX,youtube.co.ni,PROXY
+  - DOMAIN-SUFFIX,youtube.co.nl,PROXY
   - DOMAIN-SUFFIX,youtube.co.nz,PROXY
+  - DOMAIN-SUFFIX,youtube.co.rs,PROXY
   - DOMAIN-SUFFIX,youtube.co.th,PROXY
   - DOMAIN-SUFFIX,youtube.co.tz,PROXY
   - DOMAIN-SUFFIX,youtube.co.ug,PROXY
@@ -140409,6 +140417,7 @@
   - DOMAIN-SUFFIX,youtube.com.br,PROXY
   - DOMAIN-SUFFIX,youtube.com.by,PROXY
   - DOMAIN-SUFFIX,youtube.com.co,PROXY
+  - DOMAIN-SUFFIX,youtube.com.cy,PROXY
   - DOMAIN-SUFFIX,youtube.com.do,PROXY
   - DOMAIN-SUFFIX,youtube.com.ec,PROXY
   - DOMAIN-SUFFIX,youtube.com.ee,PROXY
@@ -140422,6 +140431,7 @@
   - DOMAIN-SUFFIX,youtube.com.hr,PROXY
   - DOMAIN-SUFFIX,youtube.com.jm,PROXY
   - DOMAIN-SUFFIX,youtube.com.jo,PROXY
+  - DOMAIN-SUFFIX,youtube.com.kh,PROXY
   - DOMAIN-SUFFIX,youtube.com.kw,PROXY
   - DOMAIN-SUFFIX,youtube.com.lb,PROXY
   - DOMAIN-SUFFIX,youtube.com.lv,PROXY
@@ -140454,6 +140464,7 @@
   - DOMAIN-SUFFIX,youtube.cz,PROXY
   - DOMAIN-SUFFIX,youtube.de,PROXY
   - DOMAIN-SUFFIX,youtube.dk,PROXY
+  - DOMAIN-SUFFIX,youtube.ec,PROXY
   - DOMAIN-SUFFIX,youtube.ee,PROXY
   - DOMAIN-SUFFIX,youtube.es,PROXY
   - DOMAIN-SUFFIX,youtube.fi,PROXY
@@ -140462,8 +140473,10 @@
   - DOMAIN-SUFFIX,youtube.gr,PROXY
   - DOMAIN-SUFFIX,youtube.gt,PROXY
   - DOMAIN-SUFFIX,youtube.hk,PROXY
+  - DOMAIN-SUFFIX,youtube.hn,PROXY
   - DOMAIN-SUFFIX,youtube.hr,PROXY
   - DOMAIN-SUFFIX,youtube.hu,PROXY
+  - DOMAIN-SUFFIX,youtube.id,PROXY
   - DOMAIN-SUFFIX,youtube.ie,PROXY
   - DOMAIN-SUFFIX,youtube.in,PROXY
   - DOMAIN-SUFFIX,youtube.iq,PROXY
@@ -140474,6 +140487,7 @@
   - DOMAIN-SUFFIX,youtube.kr,PROXY
   - DOMAIN-SUFFIX,youtube.kz,PROXY
   - DOMAIN-SUFFIX,youtube.la,PROXY
+  - DOMAIN-SUFFIX,youtube.li,PROXY
   - DOMAIN-SUFFIX,youtube.lk,PROXY
   - DOMAIN-SUFFIX,youtube.lt,PROXY
   - DOMAIN-SUFFIX,youtube.lu,PROXY
@@ -140515,6 +140529,7 @@
   - DOMAIN-SUFFIX,youtube.ug,PROXY
   - DOMAIN-SUFFIX,youtube.uy,PROXY
   - DOMAIN-SUFFIX,youtube.vn,PROXY
+  - DOMAIN-SUFFIX,youtubebrandcast.com,PROXY
   - DOMAIN-SUFFIX,youtubecisco.com,PROXY
   - DOMAIN-SUFFIX,youtubeeducation.com,PROXY
   - DOMAIN-SUFFIX,youtubefanfest.com,PROXY
@@ -140527,6 +140542,8 @@
   - DOMAIN-SUFFIX,youtubego.in,PROXY
   - DOMAIN-SUFFIX,youtubekids.com,PROXY
   - DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY
+  - DOMAIN-SUFFIX,youtubemusic.com,PROXY
+  - DOMAIN-SUFFIX,youtubetv.com,PROXY
   - DOMAIN-SUFFIX,youversion.com,PROXY
   - DOMAIN-SUFFIX,youversionapi.com,PROXY
   - DOMAIN-SUFFIX,youwin.com,PROXY

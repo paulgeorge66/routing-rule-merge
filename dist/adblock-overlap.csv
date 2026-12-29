@@ -150,6 +150,7 @@ proxy,"DOMAIN-SUFFIX,fout.jp",PROXY,"DOMAIN-SUFFIX,fout.jp",REJECT
 proxy,"DOMAIN-SUFFIX,free64all.com",PROXY,"DOMAIN-SUFFIX,free64all.com",REJECT
 proxy,"DOMAIN-SUFFIX,freelotto.com",PROXY,"DOMAIN-SUFFIX,freelotto.com",REJECT
 proxy,"DOMAIN-SUFFIX,fullstory.com",PROXY,"DOMAIN-SUFFIX,fullstory.com",REJECT
+proxy,"DOMAIN-SUFFIX,getsentry.com",PROXY,"DOMAIN-SUFFIX,getsentry.com",REJECT
 proxy,"DOMAIN-SUFFIX,girls.xyz",PROXY,"DOMAIN-SUFFIX,girls.xyz",REJECT
 proxy,"DOMAIN-SUFFIX,gloporn.com",PROXY,"DOMAIN-SUFFIX,gloporn.com",REJECT
 proxy,"DOMAIN-SUFFIX,gmodules.com",PROXY,"DOMAIN-SUFFIX,gmodules.com",REJECT
@@ -318,6 +319,7 @@ direct,"DOMAIN-SUFFIX,16612.cc",DIRECT,"DOMAIN-SUFFIX,16612.cc",REJECT
 direct,"DOMAIN-SUFFIX,198game.com",DIRECT,"DOMAIN-SUFFIX,198game.com",REJECT
 direct,"DOMAIN-SUFFIX,1l1.cc",DIRECT,"DOMAIN-SUFFIX,1l1.cc",REJECT
 direct,"DOMAIN-SUFFIX,1mpi.com",DIRECT,"DOMAIN-SUFFIX,1mpi.com",REJECT
+direct,"DOMAIN-SUFFIX,1nmob.com",DIRECT,"DOMAIN-SUFFIX,1nmob.com",REJECT
 direct,"DOMAIN-SUFFIX,1o057bolbb.com",DIRECT,"DOMAIN-SUFFIX,1o057bolbb.com",REJECT
 direct,"DOMAIN-SUFFIX,1rtb.com",DIRECT,"DOMAIN-SUFFIX,1rtb.com",REJECT
 direct,"DOMAIN-SUFFIX,1rtb.net",DIRECT,"DOMAIN-SUFFIX,1rtb.net",REJECT
@@ -484,6 +486,7 @@ direct,"DOMAIN-SUFFIX,cloooud.com",DIRECT,"DOMAIN-SUFFIX,cloooud.com",REJECT
 direct,"DOMAIN-SUFFIX,cmgadx.com",DIRECT,"DOMAIN-SUFFIX,cmgadx.com",REJECT
 direct,"DOMAIN-SUFFIX,cnaa123.com",DIRECT,"DOMAIN-SUFFIX,cnaa123.com",REJECT
 direct,"DOMAIN-SUFFIX,cnlink8.com",DIRECT,"DOMAIN-SUFFIX,cnlink8.com",REJECT
+direct,"DOMAIN-SUFFIX,cnxad.com",DIRECT,"DOMAIN-SUFFIX,cnxad.com",REJECT
 direct,"DOMAIN-SUFFIX,cnzz.com",DIRECT,"DOMAIN-SUFFIX,cnzz.com",REJECT
 direct,"DOMAIN-SUFFIX,coocaatv.com",DIRECT,"DOMAIN-SUFFIX,coocaatv.com",REJECT
 direct,"DOMAIN-SUFFIX,coolkaba.com",DIRECT,"DOMAIN-SUFFIX,coolkaba.com",REJECT
@@ -632,7 +635,6 @@ direct,"DOMAIN-SUFFIX,jesgoo.com",DIRECT,"DOMAIN-SUFFIX,jesgoo.com",REJECT
 direct,"DOMAIN-SUFFIX,jiankongbao.com",DIRECT,"DOMAIN-SUFFIX,jiankongbao.com",REJECT
 direct,"DOMAIN-SUFFIX,jiaopei.com",DIRECT,"DOMAIN-SUFFIX,jiaopei.com",REJECT
 direct,"DOMAIN-SUFFIX,jiedaibao.com",DIRECT,"DOMAIN-SUFFIX,jiedaibao.com",REJECT
-direct,"DOMAIN-SUFFIX,jikewan.com",DIRECT,"DOMAIN-SUFFIX,jikewan.com",REJECT
 direct,"DOMAIN-SUFFIX,jinritemai.com",DIRECT,"DOMAIN-SUFFIX,jinritemai.com",REJECT
 direct,"DOMAIN-SUFFIX,jjyx.com",DIRECT,"DOMAIN-SUFFIX,jjyx.com",REJECT
 direct,"DOMAIN-SUFFIX,jm3uvitq0.com",DIRECT,"DOMAIN-SUFFIX,jm3uvitq0.com",REJECT
