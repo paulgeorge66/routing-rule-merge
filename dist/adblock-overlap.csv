@@ -439,6 +439,7 @@ direct,"DOMAIN-SUFFIX,alipaylog.com",DIRECT,"DOMAIN-SUFFIX,alipaylog.com",REJECT
 direct,"DOMAIN-SUFFIX,api.anythinktech.com",DIRECT,"DOMAIN-SUFFIX,anythinktech.com",REJECT
 direct,"DOMAIN-SUFFIX,apitd.net",DIRECT,"DOMAIN-SUFFIX,apitd.net",REJECT
 direct,"DOMAIN-SUFFIX,apkevery.com",DIRECT,"DOMAIN-SUFFIX,apkevery.com",REJECT
+direct,"DOMAIN-SUFFIX,appsflyer-cn.com",DIRECT,"DOMAIN-SUFFIX,appsflyer-cn.com",REJECT
 direct,"DOMAIN-SUFFIX,aqyad.com",DIRECT,"DOMAIN-SUFFIX,aqyad.com",REJECT
 direct,"DOMAIN-SUFFIX,arpun.com",DIRECT,"DOMAIN-SUFFIX,arpun.com",REJECT
 direct,"DOMAIN-SUFFIX,atpanel.com",DIRECT,"DOMAIN-SUFFIX,atpanel.com",REJECT
