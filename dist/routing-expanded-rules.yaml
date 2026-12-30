@@ -12943,6 +12943,10 @@
   - DOMAIN-SUFFIX,allrace.com,DIRECT
   - DOMAIN-SUFFIX,allred.vip,DIRECT
   - DOMAIN-SUFFIX,allsafeip.com,DIRECT
+  - DOMAIN-SUFFIX,allsaints.group,DIRECT
+  - DOMAIN-SUFFIX,allsaints.site,DIRECT
+  - DOMAIN-SUFFIX,allsaints.tv,DIRECT
+  - DOMAIN-SUFFIX,allsaintsm.com,DIRECT
   - DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT
   - DOMAIN-SUFFIX,allschool.com,DIRECT
   - DOMAIN-SUFFIX,allschoolcdn.com,DIRECT
@@ -14175,6 +14179,9 @@
   - DOMAIN-SUFFIX,aso114.com,DIRECT
   - DOMAIN-SUFFIX,aso120.com,DIRECT
   - DOMAIN-SUFFIX,asoasm.com,DIRECT
+  - DOMAIN-SUFFIX,asofme.com,DIRECT
+  - DOMAIN-SUFFIX,asofone.com,DIRECT
+  - DOMAIN-SUFFIX,asofone.xyz,DIRECT
   - DOMAIN-SUFFIX,asosde.com,DIRECT
   - DOMAIN-SUFFIX,asosoaiid.com,DIRECT
   - DOMAIN-SUFFIX,asp168.com,DIRECT
@@ -15037,6 +15044,7 @@
   - DOMAIN-SUFFIX,baiduxiaodai.com,DIRECT
   - DOMAIN-SUFFIX,baiduxiaoshuo.com,DIRECT
   - DOMAIN-SUFFIX,baiduyangguang.org,DIRECT
+  - DOMAIN-SUFFIX,baiduyijian.com,DIRECT
   - DOMAIN-SUFFIX,baiduyun.com,DIRECT
   - DOMAIN-SUFFIX,baiduyun.wiki,DIRECT
   - DOMAIN-SUFFIX,baiduyuncdn.com,DIRECT
@@ -20390,6 +20398,7 @@
   - DOMAIN-SUFFIX,cddscj.com,DIRECT
   - DOMAIN-SUFFIX,cddsgk.com,DIRECT
   - DOMAIN-SUFFIX,cddwlkj.com,DIRECT
+  - DOMAIN-SUFFIX,cddyjy.com,DIRECT
   - DOMAIN-SUFFIX,cdeaa.com,DIRECT
   - DOMAIN-SUFFIX,cdedu.com,DIRECT
   - DOMAIN-SUFFIX,cdeledu.com,DIRECT
@@ -21122,6 +21131,7 @@
   - DOMAIN-SUFFIX,cgris.net,DIRECT
   - DOMAIN-SUFFIX,cgrpark.com,DIRECT
   - DOMAIN-SUFFIX,cgrzzl.com,DIRECT
+  - DOMAIN-SUFFIX,cgsan.com,DIRECT
   - DOMAIN-SUFFIX,cgsec.com,DIRECT
   - DOMAIN-SUFFIX,cgsfusion.com,DIRECT
   - DOMAIN-SUFFIX,cgsoft.net,DIRECT
@@ -27533,6 +27543,7 @@
   - DOMAIN-SUFFIX,cys.world,DIRECT
   - DOMAIN-SUFFIX,cysq.com,DIRECT
   - DOMAIN-SUFFIX,cystool.com,DIRECT
+  - DOMAIN-SUFFIX,cysuo.com,DIRECT
   - DOMAIN-SUFFIX,cyswkj.com,DIRECT
   - DOMAIN-SUFFIX,cyswxa.com,DIRECT
   - DOMAIN-SUFFIX,cysy-cn.com,DIRECT
@@ -30683,6 +30694,7 @@
   - DOMAIN-SUFFIX,doubanio.com,DIRECT
   - DOMAIN-SUFFIX,doubao-dev.com,DIRECT
   - DOMAIN-SUFFIX,doubao.com,DIRECT
+  - DOMAIN-SUFFIX,doubao.link,DIRECT
   - DOMAIN-SUFFIX,doubaoapps.com,DIRECT
   - DOMAIN-SUFFIX,doubaocdn.com,DIRECT
   - DOMAIN-SUFFIX,doubaozhidao.com,DIRECT
@@ -57387,6 +57399,7 @@
   - DOMAIN-SUFFIX,kdclub.net,DIRECT
   - DOMAIN-SUFFIX,kdcnu.com,DIRECT
   - DOMAIN-SUFFIX,kdf.ink,DIRECT
+  - DOMAIN-SUFFIX,kdgalaxy.com,DIRECT
   - DOMAIN-SUFFIX,kdgcsoft.com,DIRECT
   - DOMAIN-SUFFIX,kdhaf.com,DIRECT
   - DOMAIN-SUFFIX,kdhj-edu.net,DIRECT
@@ -73859,6 +73872,7 @@
   - DOMAIN-SUFFIX,qianwanku.com,DIRECT
   - DOMAIN-SUFFIX,qianwen.com,DIRECT
   - DOMAIN-SUFFIX,qianwenai.com,DIRECT
+  - DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT
   - DOMAIN-SUFFIX,qianxiangbank.com,DIRECT
   - DOMAIN-SUFFIX,qianxibj.net,DIRECT
   - DOMAIN-SUFFIX,qianximiye.com,DIRECT
@@ -87220,6 +87234,7 @@
   - DOMAIN-SUFFIX,tencentcloudipv6.com,DIRECT
   - DOMAIN-SUFFIX,tencentcloudlab.com,DIRECT
   - DOMAIN-SUFFIX,tencentcloudlive.com,DIRECT
+  - DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT
   - DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT
   - DOMAIN-SUFFIX,tencentcloudmq.com,DIRECT
   - DOMAIN-SUFFIX,tencentcloudns.com,DIRECT
@@ -127453,6 +127468,7 @@
   - DOMAIN-SUFFIX,institut-tibetain.org,PROXY
   - DOMAIN-SUFFIX,instituteofwar.org,PROXY
   - DOMAIN-SUFFIX,insuyo.xyz,PROXY
+  - DOMAIN-SUFFIX,int-azure-api.net,PROXY
   - DOMAIN-SUFFIX,intagram.com,PROXY
   - DOMAIN-SUFFIX,intagrm.com,PROXY
   - DOMAIN-SUFFIX,intc.com,PROXY
@@ -130822,6 +130838,7 @@
   - DOMAIN-SUFFIX,namethatpornad.com,PROXY
   - DOMAIN-SUFFIX,namu.wiki,PROXY
   - DOMAIN-SUFFIX,nan-net.com,PROXY
+  - DOMAIN-SUFFIX,nano.org,PROXY
   - DOMAIN-SUFFIX,nanopool.org,PROXY
   - DOMAIN-SUFFIX,nantobank.co.jp,PROXY
   - DOMAIN-SUFFIX,nanyang.com,PROXY
@@ -134013,6 +134030,7 @@
   - DOMAIN-SUFFIX,regiongold.com,PROXY
   - DOMAIN-SUFFIX,registerhulu.com,PROXY
   - DOMAIN-SUFFIX,registeridm.com,PROXY
+  - DOMAIN-SUFFIX,regprivate.ru,PROXY
   - DOMAIN-SUFFIX,reiporno.com,PROXY
   - DOMAIN-SUFFIX,relateiq.com,PROXY
   - DOMAIN-SUFFIX,religionnews.com,PROXY
@@ -137688,6 +137706,7 @@
   - DOMAIN-SUFFIX,usvimosquito.com,PROXY
   - DOMAIN-SUFFIX,usvimosquitoproject.com,PROXY
   - DOMAIN-SUFFIX,utdstc.com,PROXY
+  - DOMAIN-SUFFIX,utopia.cool,PROXY
   - DOMAIN-SUFFIX,utopianpal.com,PROXY
   - DOMAIN-SUFFIX,uug22.com,PROXY
   - DOMAIN-SUFFIX,uug23.com,PROXY

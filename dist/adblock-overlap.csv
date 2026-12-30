@@ -319,7 +319,6 @@ direct,"DOMAIN-SUFFIX,16612.cc",DIRECT,"DOMAIN-SUFFIX,16612.cc",REJECT
 direct,"DOMAIN-SUFFIX,198game.com",DIRECT,"DOMAIN-SUFFIX,198game.com",REJECT
 direct,"DOMAIN-SUFFIX,1l1.cc",DIRECT,"DOMAIN-SUFFIX,1l1.cc",REJECT
 direct,"DOMAIN-SUFFIX,1mpi.com",DIRECT,"DOMAIN-SUFFIX,1mpi.com",REJECT
-direct,"DOMAIN-SUFFIX,1nmob.com",DIRECT,"DOMAIN-SUFFIX,1nmob.com",REJECT
 direct,"DOMAIN-SUFFIX,1o057bolbb.com",DIRECT,"DOMAIN-SUFFIX,1o057bolbb.com",REJECT
 direct,"DOMAIN-SUFFIX,1rtb.com",DIRECT,"DOMAIN-SUFFIX,1rtb.com",REJECT
 direct,"DOMAIN-SUFFIX,1rtb.net",DIRECT,"DOMAIN-SUFFIX,1rtb.net",REJECT
@@ -439,7 +438,6 @@ direct,"DOMAIN-SUFFIX,alipaylog.com",DIRECT,"DOMAIN-SUFFIX,alipaylog.com",REJECT
 direct,"DOMAIN-SUFFIX,api.anythinktech.com",DIRECT,"DOMAIN-SUFFIX,anythinktech.com",REJECT
 direct,"DOMAIN-SUFFIX,apitd.net",DIRECT,"DOMAIN-SUFFIX,apitd.net",REJECT
 direct,"DOMAIN-SUFFIX,apkevery.com",DIRECT,"DOMAIN-SUFFIX,apkevery.com",REJECT
-direct,"DOMAIN-SUFFIX,appsflyer-cn.com",DIRECT,"DOMAIN-SUFFIX,appsflyer-cn.com",REJECT
 direct,"DOMAIN-SUFFIX,aqyad.com",DIRECT,"DOMAIN-SUFFIX,aqyad.com",REJECT
 direct,"DOMAIN-SUFFIX,arpun.com",DIRECT,"DOMAIN-SUFFIX,arpun.com",REJECT
 direct,"DOMAIN-SUFFIX,atpanel.com",DIRECT,"DOMAIN-SUFFIX,atpanel.com",REJECT
