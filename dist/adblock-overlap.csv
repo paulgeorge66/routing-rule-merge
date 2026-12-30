@@ -84,8 +84,6 @@ proxy,"DOMAIN-SUFFIX,atlasdmt.com",PROXY,"DOMAIN-SUFFIX,atlasdmt.com",REJECT
 proxy,"DOMAIN-SUFFIX,avgle.com",PROXY,"DOMAIN-SUFFIX,avgle.com",REJECT
 proxy,"DOMAIN-SUFFIX,awempire.com",PROXY,"DOMAIN-SUFFIX,awempire.com",REJECT
 proxy,"DOMAIN-SUFFIX,awstrack.me",PROXY,"DOMAIN-SUFFIX,awstrack.me",REJECT
-proxy,"DOMAIN-SUFFIX,bbc-reporting-api.app",PROXY,"DOMAIN-SUFFIX,bbc-reporting-api.app",REJECT
-proxy,"DOMAIN-SUFFIX,bbthat.com",PROXY,"DOMAIN-SUFFIX,bbthat.com",REJECT
 proxy,"DOMAIN-SUFFIX,beget.tech",PROXY,"DOMAIN-SUFFIX,beget.tech",REJECT
 proxy,"DOMAIN-SUFFIX,bestsrv.de",PROXY,"DOMAIN-SUFFIX,bestsrv.de",REJECT
 proxy,"DOMAIN-SUFFIX,bibox.com",PROXY,"DOMAIN-SUFFIX,bibox.com",REJECT
@@ -96,7 +94,6 @@ proxy,"DOMAIN-SUFFIX,blogcatalog.com",PROXY,"DOMAIN-SUFFIX,blogcatalog.com",REJE
 proxy,"DOMAIN-SUFFIX,bloglines.com",PROXY,"DOMAIN-SUFFIX,bloglines.com",REJECT
 proxy,"DOMAIN-SUFFIX,bloglovin.com",PROXY,"DOMAIN-SUFFIX,bloglovin.com",REJECT
 proxy,"DOMAIN-SUFFIX,bluekai.com",PROXY,"DOMAIN-SUFFIX,bluekai.com",REJECT
-proxy,"DOMAIN-SUFFIX,bluffyporn.com",PROXY,"DOMAIN-SUFFIX,bluffyporn.com",REJECT
 proxy,"DOMAIN-SUFFIX,bntrace.com",PROXY,"DOMAIN-SUFFIX,bntrace.com",REJECT
 proxy,"DOMAIN-SUFFIX,bongacams.com",PROXY,"DOMAIN-SUFFIX,bongacams.com",REJECT
 proxy,"DOMAIN-SUFFIX,bronto.com",PROXY,"DOMAIN-SUFFIX,bronto.com",REJECT
@@ -123,7 +120,6 @@ proxy,"DOMAIN-SUFFIX,deja.com",PROXY,"DOMAIN-SUFFIX,deja.com",REJECT
 proxy,"DOMAIN-SUFFIX,demdex.net",PROXY,"DOMAIN-SUFFIX,demdex.net",REJECT
 proxy,"DOMAIN-SUFFIX,digitaldesire.com",PROXY,"DOMAIN-SUFFIX,digitaldesire.com",REJECT
 proxy,"DOMAIN-SUFFIX,dirty.games",PROXY,"DOMAIN-SUFFIX,dirty.games",REJECT
-proxy,"DOMAIN-SUFFIX,disneyplus.bn5x.net",PROXY,"DOMAIN-SUFFIX,bn5x.net",REJECT
 proxy,"DOMAIN-SUFFIX,dm-event.net",PROXY,"DOMAIN-SUFFIX,dm-event.net",REJECT
 proxy,"DOMAIN-SUFFIX,dobbyporn.com",PROXY,"DOMAIN-SUFFIX,dobbyporn.com",REJECT
 proxy,"DOMAIN-SUFFIX,doubleclick-cn.net",PROXY,"DOMAIN-SUFFIX,doubleclick-cn.net",REJECT
@@ -362,7 +358,6 @@ direct,"DOMAIN-SUFFIX,57573zubo36833.com",DIRECT,"DOMAIN-SUFFIX,57573zubo36833.c
 direct,"DOMAIN-SUFFIX,58tg.com",DIRECT,"DOMAIN-SUFFIX,58tg.com",REJECT
 direct,"DOMAIN-SUFFIX,595image.com",DIRECT,"DOMAIN-SUFFIX,595image.com",REJECT
 direct,"DOMAIN-SUFFIX,5enhjla7z.com",DIRECT,"DOMAIN-SUFFIX,5enhjla7z.com",REJECT
-direct,"DOMAIN-SUFFIX,5hffr1p22j.com",DIRECT,"DOMAIN-SUFFIX,5hffr1p22j.com",REJECT
 direct,"DOMAIN-SUFFIX,5pub.com",DIRECT,"DOMAIN-SUFFIX,5pub.com",REJECT
 direct,"DOMAIN-SUFFIX,5qzone.net",DIRECT,"DOMAIN-SUFFIX,5qzone.net",REJECT
 direct,"DOMAIN-SUFFIX,60608787.com",DIRECT,"DOMAIN-SUFFIX,60608787.com",REJECT
@@ -396,9 +391,6 @@ direct,"DOMAIN-SUFFIX,961.com",DIRECT,"DOMAIN-SUFFIX,961.com",REJECT
 direct,"DOMAIN-SUFFIX,96382zubo66756.com",DIRECT,"DOMAIN-SUFFIX,96382zubo66756.com",REJECT
 direct,"DOMAIN-SUFFIX,9800.com",DIRECT,"DOMAIN-SUFFIX,9800.com",REJECT
 direct,"DOMAIN-SUFFIX,9991.com",DIRECT,"DOMAIN-SUFFIX,9991.com",REJECT
-direct,"DOMAIN-SUFFIX,9wee.com",DIRECT,"DOMAIN-SUFFIX,9wee.com",REJECT
-direct,"DOMAIN-SUFFIX,a3p4.net",DIRECT,"DOMAIN-SUFFIX,a3p4.net",REJECT
-direct,"DOMAIN-SUFFIX,a4xvv2g18l.com",DIRECT,"DOMAIN-SUFFIX,a4xvv2g18l.com",REJECT
 direct,"DOMAIN-SUFFIX,abbyychina.com",DIRECT,"DOMAIN-SUFFIX,abbyychina.com",REJECT
 direct,"DOMAIN-SUFFIX,abond.net",DIRECT,"DOMAIN-SUFFIX,abond.net",REJECT
 direct,"DOMAIN-SUFFIX,acobt.tech",DIRECT,"DOMAIN-SUFFIX,acobt.tech",REJECT
@@ -428,16 +420,13 @@ direct,"DOMAIN-SUFFIX,adxvip.com",DIRECT,"DOMAIN-SUFFIX,adxvip.com",REJECT
 direct,"DOMAIN-SUFFIX,adyun.com",DIRECT,"DOMAIN-SUFFIX,adyun.com",REJECT
 direct,"DOMAIN-SUFFIX,aiclk.com",DIRECT,"DOMAIN-SUFFIX,aiclk.com",REJECT
 direct,"DOMAIN-SUFFIX,ainb12251zh.com",DIRECT,"DOMAIN-SUFFIX,ainb12251zh.com",REJECT
-direct,"DOMAIN-SUFFIX,aivaylaco.com",DIRECT,"DOMAIN-SUFFIX,aivaylaco.com",REJECT
-direct,"DOMAIN-SUFFIX,aiwanma99.com",DIRECT,"DOMAIN-SUFFIX,aiwanma99.com",REJECT
 direct,"DOMAIN-SUFFIX,aiwei365.net",DIRECT,"DOMAIN-SUFFIX,aiwei365.net",REJECT
 direct,"DOMAIN-SUFFIX,aizhantj.com",DIRECT,"DOMAIN-SUFFIX,aizhantj.com",REJECT
-direct,"DOMAIN-SUFFIX,ajiang.net",DIRECT,"DOMAIN-SUFFIX,ajiang.net",REJECT
 direct,"DOMAIN-SUFFIX,alipansou.com",DIRECT,"DOMAIN-SUFFIX,alipansou.com",REJECT
-direct,"DOMAIN-SUFFIX,alipaylog.com",DIRECT,"DOMAIN-SUFFIX,alipaylog.com",REJECT
 direct,"DOMAIN-SUFFIX,api.anythinktech.com",DIRECT,"DOMAIN-SUFFIX,anythinktech.com",REJECT
 direct,"DOMAIN-SUFFIX,apitd.net",DIRECT,"DOMAIN-SUFFIX,apitd.net",REJECT
 direct,"DOMAIN-SUFFIX,apkevery.com",DIRECT,"DOMAIN-SUFFIX,apkevery.com",REJECT
+direct,"DOMAIN-SUFFIX,appsflyer-cn.com",DIRECT,"DOMAIN-SUFFIX,appsflyer-cn.com",REJECT
 direct,"DOMAIN-SUFFIX,aqyad.com",DIRECT,"DOMAIN-SUFFIX,aqyad.com",REJECT
 direct,"DOMAIN-SUFFIX,arpun.com",DIRECT,"DOMAIN-SUFFIX,arpun.com",REJECT
 direct,"DOMAIN-SUFFIX,atpanel.com",DIRECT,"DOMAIN-SUFFIX,atpanel.com",REJECT
@@ -460,9 +449,6 @@ direct,"DOMAIN-SUFFIX,biddingx.com",DIRECT,"DOMAIN-SUFFIX,biddingx.com",REJECT
 direct,"DOMAIN-SUFFIX,bidtoolads.com",DIRECT,"DOMAIN-SUFFIX,bidtoolads.com",REJECT
 direct,"DOMAIN-SUFFIX,bigwww.com",DIRECT,"DOMAIN-SUFFIX,bigwww.com",REJECT
 direct,"DOMAIN-SUFFIX,biqubao.com",DIRECT,"DOMAIN-SUFFIX,biqubao.com",REJECT
-direct,"DOMAIN-SUFFIX,bjmantis.net",DIRECT,"DOMAIN-SUFFIX,bjmantis.net",REJECT
-direct,"DOMAIN-SUFFIX,bobo.com",DIRECT,"DOMAIN-SUFFIX,bobo.com",REJECT
-direct,"DOMAIN-SUFFIX,bootcss.com",DIRECT,"DOMAIN-SUFFIX,bootcss.com",REJECT
 direct,"DOMAIN-SUFFIX,bsccdn.net",DIRECT,"DOMAIN-SUFFIX,bsccdn.net",REJECT
 direct,"DOMAIN-SUFFIX,btyou.com",DIRECT,"DOMAIN-SUFFIX,btyou.com",REJECT
 direct,"DOMAIN-SUFFIX,bxsnews.com",DIRECT,"DOMAIN-SUFFIX,bxsnews.com",REJECT
@@ -751,7 +737,6 @@ direct,"DOMAIN-SUFFIX,ptmind.com",DIRECT,"DOMAIN-SUFFIX,ptmind.com",REJECT
 direct,"DOMAIN-SUFFIX,puata.info",DIRECT,"DOMAIN-SUFFIX,puata.info",REJECT
 direct,"DOMAIN-SUFFIX,pushauction.com",DIRECT,"DOMAIN-SUFFIX,pushauction.com",REJECT
 direct,"DOMAIN-SUFFIX,q1.com",DIRECT,"DOMAIN-SUFFIX,q1.com",REJECT
-direct,"DOMAIN-SUFFIX,qcjslm.com",DIRECT,"DOMAIN-SUFFIX,qcjslm.com",REJECT
 direct,"DOMAIN-SUFFIX,qh7ptb6mc.com",DIRECT,"DOMAIN-SUFFIX,qh7ptb6mc.com",REJECT
 direct,"DOMAIN-SUFFIX,qhupdate.com",DIRECT,"DOMAIN-SUFFIX,qhupdate.com",REJECT
 direct,"DOMAIN-SUFFIX,qifake.com",DIRECT,"DOMAIN-SUFFIX,qifake.com",REJECT
