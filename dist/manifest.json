@@ -72,18 +72,18 @@
       "rules": null
     },
     "proxy-dns-domains.yaml": {
-      "bytes": 605344,
-      "sha256": "aadbf1282b5060baedfec50cacc15c2ad18a26e53ebc4aada050ed7faa4b89c5",
-      "rules": 24895
+      "bytes": 605462,
+      "sha256": "a4d1672923b2c638c0202a20bc5c28a182b2753a064559de6deae5c86b8b8114",
+      "rules": 24900
     },
     "proxy-domains.list": {
-      "bytes": 404946,
-      "sha256": "53f2aef4e10a5ecec2fd088e3e4907326ad7337280ed197b8589262626bb0179",
-      "rules": 24841
+      "bytes": 405024,
+      "sha256": "5dd330df4ac72ac683f4486379e1adda2cd79d667e7031c781126fa590848cc0",
+      "rules": 24846
     },
     "proxy-domains.mrs": {
-      "bytes": 179527,
-      "sha256": "f2d29078cf0ebd7274e57e0e713f3f4d729726945c42ee7ad4f2b0272b7c4e73",
+      "bytes": 179879,
+      "sha256": "2f08dc5c0812c57293a101199e7c7bf95486fdc31241c66b8308b5ae615c5227",
       "rules": null
     },
     "proxy-misc.list": {
@@ -92,19 +92,19 @@
       "rules": 0
     },
     "routing-dns-providers.yaml": {
-      "bytes": 3388066,
-      "sha256": "5857879ad6a6a849e5c42fd29ee5032bd092f39a5b9e9d29f812c7ecc0160478",
-      "rules": 135322
+      "bytes": 3388194,
+      "sha256": "5d385f5dae3cd0a9989f1d7dfbd696ed97378afc4e2e72926205e517872a366e",
+      "rules": 135327
     },
     "routing-expanded-fragment.yaml": {
-      "bytes": 5368275,
-      "sha256": "c92aa30e8018c91ffc1cb8fff1fdbd78a45ea3f7c5e2a5b5f4b9a2ac76afd2f2",
-      "rules": 140856
+      "bytes": 5368463,
+      "sha256": "45cc5355cd61b4df611d3a586b40a5c930ad3b876c056bb81e4c38c9c4468f03",
+      "rules": 140861
     },
     "routing-expanded-rules.yaml": {
-      "bytes": 5368291,
-      "sha256": "8f48d570d10a625ad87a1c9842363db2b491fe72b5640042e371aea0fa6a6b4d",
-      "rules": 140857
+      "bytes": 5368479,
+      "sha256": "ca7b27b643e9ec529ee2dbbdbb134276caadf706e1c90c5a67c1d0147a102b20",
+      "rules": 140862
     },
     "top-direct.list": {
       "bytes": 20563,
